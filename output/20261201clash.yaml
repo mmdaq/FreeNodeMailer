@@ -1,0 +1,2843 @@
+# FreeNodeMailer 每日可用节点 | 生成时间(北京时间) 2026-12-01 13:06:47
+mixed-port: 7890
+allow-lan: false
+bind-address: 127.0.0.1
+mode: rule
+log-level: info
+ipv6: true
+unified-delay: true
+tcp-concurrent: true
+find-process-mode: strict
+external-controller: 127.0.0.1:9097
+geodata-mode: true
+geodata-loader: standard
+geo-auto-update: true
+geo-update-interval: 168
+profile:
+  store-selected: true
+  store-fake-ip: true
+sniffer:
+  enable: true
+  sniff:
+    HTTP:
+      ports:
+      - 80
+      - 8080-8880
+      override-destination: true
+    TLS:
+      ports:
+      - 443
+      - 8443
+    QUIC:
+      ports:
+      - 443
+      - 8443
+  skip-domain:
+  - Mijia Cloud
+  - +.push.apple.com
+dns:
+  enable: true
+  listen: 127.0.0.1:1053
+  ipv6: true
+  respect-rules: true
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+  - '*.lan'
+  - '*.local'
+  - +.msftconnecttest.com
+  - +.msftncsi.com
+  - localhost.ptlogin2.qq.com
+  - +.qq.com
+  - +.wechat.com
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  nameserver:
+  - https://223.5.5.5/dns-query
+  - https://1.12.12.12/dns-query
+  proxy-server-nameserver:
+  - https://223.5.5.5/dns-query
+  - 223.5.5.5
+  nameserver-policy:
+    geosite:cn,private:
+    - https://223.5.5.5/dns-query
+    - 223.5.5.5
+    geosite:geolocation-!cn:
+    - https://1.12.12.12/dns-query
+    - tls://8.8.8.8:853
+proxies:
+- name: 美国 (25)
+  type: ss
+  server: 156.146.38.168
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 美国 (28)
+  type: ss
+  server: 156.146.38.169
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 美国 (22)
+  type: ss
+  server: 156.146.38.170
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 美国 (24)
+  type: ss
+  server: 108.181.88.2
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 6yzcGxLalx0T
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 西班牙 007
+  type: vless
+  server: 185.18.250.2
+  port: 443
+  uuid: af3631e1-b5ca-430c-8d1c-bf6ea25041f4
+  tls: true
+  udp: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: worker3.fotatoc62553.workers.dev
+    path: /ZSwEHuFy9lC7zgDp
+  servername: worker3.fotatoc62553.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  tfo: false
+- name: 美国+得克萨斯州达拉斯Cloudflare+Warp节点
+  type: vless
+  server: 8.6.112.0
+  port: 443
+  uuid: 2ef30a82-2f35-42a7-8908-da4b6124f293
+  tls: true
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: worker3.jiyaho8345.workers.dev
+  servername: worker3.jiyaho8345.workers.dev
+  client-fingerprint: chrome
+- name: shadowsocks-1827963043
+  type: ss
+  server: 107.151.182.253
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: shadowsocks-1827962976
+  type: ss
+  server: 107.151.182.197
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 美国 (21)
+  type: ss
+  server: 173.244.56.6
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: shadowsocks-1870576345
+  type: ss
+  server: 79.110.54.250
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: vless-2073264143
+  type: vless
+  server: 38.145.220.193
+  port: 443
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+  tls: true
+  udp: true
+  network: tcp
+  reality-opts:
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    short-id: 446efed1ff571486
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 美国 (48)
+  type: vmess
+  server: 166.1.18.220
+  port: 443
+  uuid: 598395e6-f4e3-46fa-ba85-0a8e48c9d677
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: ws
+  ws-opts:
+    path: /api/v1/graphql
+    headers:
+      Host: cg1c16.waimaojd.com
+  servername: cg1c16.waimaojd.com
+  sni: cg1c16.waimaojd.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 美国 (19)
+  type: ss
+  server: 173.244.56.9
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 美国 (14)
+  type: vmess
+  server: 166.1.18.196
+  port: 443
+  uuid: 598395e6-f4e3-46fa-ba85-0a8e48c9d677
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: ws
+  ws-opts:
+    path: /api/v1/graphql
+    headers:
+      Host: cg1c15.waimaojd.com
+  servername: cg1c15.waimaojd.com
+  sni: cg1c15.waimaojd.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: shadowsocks-1958949310
+  type: ss
+  server: 38.22.17.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: vmess-1971566580
+  type: vmess
+  server: 38.22.17.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: shadowsocks-1959020483
+  type: ss
+  server: 38.22.17.139
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: vmess-1971566605
+  type: vmess
+  server: 172.111.36.126
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: vmess-2008695027
+  type: vmess
+  server: 172.111.36.253
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: shadowsocks-1959021490
+  type: ss
+  server: 167.88.63.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: shadowsocks-1959070404
+  type: ss
+  server: 172.111.36.123
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: shadowsocks-1959022485
+  type: ss
+  server: 38.22.17.219
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: shadowsocks-1959019494
+  type: ss
+  server: 149.40.57.133
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: shadowsocks-1959049522
+  type: ss
+  server: 38.121.43.231
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: shadowsocks-2075766067
+  type: ss
+  server: 129.146.73.172
+  port: 50356
+  cipher: 2022-blake3-chacha20-poly1305
+  password: WfPA+Vaf13eHsft/JjMBj0KEf3y3u5FcTpVUvis4D6g=
+  udp: true
+- name: vless-2008695006
+  type: vless
+  server: 38.121.43.108
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  udp: true
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: vless-2008695914
+  type: vless
+  server: 38.121.43.102
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  udp: true
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: vmess-1973560016
+  type: vmess
+  server: 167.88.63.39
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: vmess-2074188242
+  type: vmess
+  server: 38.22.17.197
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: vless-2008695932
+  type: vless
+  server: 38.83.114.83
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  udp: true
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: vmess-2074696705
+  type: vmess
+  server: 167.88.63.99
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: shadowsocks-1959112349
+  type: ss
+  server: 149.40.57.134
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: shadowsocks-1959048538
+  type: ss
+  server: 149.40.57.138
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-216.105.168.18-0181
+  type: ss
+  server: 216.105.168.18
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: hCCWOcIsK5wrFz4OX70rWf
+- name: shadowsocks-1959049526
+  type: ss
+  server: 38.22.17.214
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: vmess-1973560007
+  type: vmess
+  server: 38.22.17.64
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: vmess-1961344313
+  type: vmess
+  server: 167.88.63.47
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: shadowsocks-1959047521
+  type: ss
+  server: 38.121.43.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-38.121.43.225-0148
+  type: ss
+  server: 38.121.43.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: vmess-1971566556
+  type: vmess
+  server: 172.111.36.123
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 美国 (11)
+  type: ss
+  server: 108.181.9.202
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: G5p6ww4o67HB
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: vmess-1973548005
+  type: vmess
+  server: 172.111.36.147
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: shadowsocks-1959069405
+  type: ss
+  server: 167.88.63.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: vmess-2074188251
+  type: vmess
+  server: 172.111.36.244
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: vmess-1971566479
+  type: vmess
+  server: 38.22.17.251
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: shadowsocks-1959050518
+  type: ss
+  server: 149.40.57.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国 (16)
+  type: ss
+  server: 216.105.168.18
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: bQZl7HDxSabr1FurTYQHFU
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 🇺🇸US-162.251.62.31-0158
+  type: ss
+  server: 162.251.62.31
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: vmess-1987839140
+  type: vmess
+  server: 162.251.62.42
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: vmess-1961344262
+  type: vmess
+  server: 38.91.107.188
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: vmess-1961344297
+  type: vmess
+  server: 172.111.36.137
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: vmess-2074188250
+  type: vmess
+  server: 167.88.63.37
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: shadowsocks-1959069396
+  type: ss
+  server: 38.91.107.188
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: shadowsocks-1958949299
+  type: ss
+  server: 23.150.152.38
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: shadowsocks-1827147700
+  type: ss
+  server: 138.199.42.68
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 美国 (2)
+  type: vless
+  server: 66.253.5.140
+  port: 443
+  uuid: a3539939-c3f7-4d9e-a373-55bb3591f035
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: z1WoBfyDtZcI4DNXp4EA32NQl7n0s44QM9xoGY4S6CY
+    short-id: d0dc4dceed180046
+  servername: www.latimes.com
+  sni: www.latimes.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇺🇸US-172.111.38.72-0175
+  type: ss
+  server: 172.111.38.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 美国 (35)
+  type: ss
+  server: 15.204.247.244
+  port: 443
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 美国 (34)
+  type: ss
+  server: 37.19.198.236
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 美国 (31)
+  type: ss
+  server: 37.19.198.244
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 🇺🇸US-38.128.66.32-0162
+  type: ss
+  server: 38.128.66.32
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 美国 (33)
+  type: ss
+  server: 37.19.198.160
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 美国 (37)
+  type: ss
+  server: 38.99.82.34
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: TyWIy6paiFUX
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 美国 (38)
+  type: ss
+  server: 108.181.133.138
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: H12pAAJYL
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 🇺🇸US-38.91.100.39-0185
+  type: ss
+  server: 38.91.100.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 美国 432
+  type: vless
+  server: 216.106.185.158
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  tls: true
+  udp: true
+  network: tcp
+  servername: kuruish.org
+  skip-cert-verify: false
+  tfo: false
+  client-fingerprint: chrome
+- name: '@DeltaKroneckerGithub_3021_IPV4'
+  type: vmess
+  server: 172.64.145.93
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+- name: 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  type: vmess
+  server: 188.114.99.137
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+- name: 🇺🇸_US_美国_IPV4 (9)
+  type: vmess
+  server: 104.18.42.163
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+- name: 美国 (32)
+  type: ss
+  server: 37.19.198.243
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 🇨🇦CA-51.79.49.116-0260
+  type: ss
+  server: 51.79.49.116
+  port: 8882
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: 美国 (27)
+  type: ss
+  server: 198.98.53.130
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 🇨🇦CA-51.222.12.127-0223
+  type: ss
+  server: 51.222.12.127
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+- name: 美国 (29)
+  type: ss
+  server: 67.220.73.247
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: DGjtV63aPW3E
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
+  type: vmess
+  server: 172.67.190.164
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 | USA 11
+  type: vmess
+  server: 107.175.76.215
+  port: 1288
+  uuid: 29a72eac-a4d1-4526-8fa0-d3ecc4e38b44
+  alterId: 0
+  cipher: auto
+  tls: false
+  udp: true
+  network: http
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /QQqun-737805443
+  skip-cert-verify: true
+  alpn:
+  - ''
+  client-fingerprint: chrome
+- name: 加拿大 (3)
+  type: ss
+  server: 134.195.198.163
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: PmCqK98WqhSC
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 10
+  type: vmess
+  server: 107.172.18.132
+  port: 52080
+  uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
+  alterId: 0
+  cipher: auto
+  tls: false
+  udp: true
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /3x
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 | USA 1
+  type: vmess
+  server: 172.245.106.236
+  port: 23567
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  alterId: 0
+  cipher: auto
+  tls: false
+  udp: true
+  network: http
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 加拿大 (2)
+  type: ss
+  server: 149.22.95.183
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 9
+  type: vmess
+  server: 172.245.106.236
+  port: 52080
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  alterId: 0
+  cipher: auto
+  tls: false
+  udp: true
+  network: http
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 🇺🇸US-15.204.233.41-0235
+  type: ss
+  server: 15.204.233.41
+  port: 8882
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: 🇺🇸US-193.151.163.18-0109
+  type: ss
+  server: 193.151.163.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇸ES-5.188.181.201-0248
+  type: ss
+  server: 5.188.181.201
+  port: 9027
+  cipher: aes-256-cfb
+  password: EXN3S3eQpjE7EJu8
+- name: 🇪🇸ES-5.188.181.201-5736
+  type: ss
+  server: 5.188.181.201
+  port: 9014
+  cipher: aes-256-cfb
+  password: KnJGad3FqTvjqbaX
+- name: 🇪🇸ES-5.188.181.201-0229
+  type: ss
+  server: 5.188.181.201
+  port: 9025
+  cipher: aes-256-cfb
+  password: XPtzA9sCug3SPR4c
+- name: 🇺🇸US-179.255.132.69-5625
+  type: trojan
+  server: 179.255.132.69
+  port: 443
+  password: humanity
+  tls: true
+  udp: true
+  servername: www.cordweave.com
+  client-fingerprint: chrome
+- name: 🇬🇧GB-198.244.202.215-0192
+  type: ss
+  server: 198.244.202.215
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 英国 (2)
+  type: ss
+  server: 158.173.24.73
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 英国
+  type: vless
+  server: 31.76.39.214
+  port: 443
+  uuid: 06e4106d-7ba1-4a09-8693-c9468da434ca
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: uNL3_EHXan1xpM4dOZDPN46p0hKl33r1KFKXeLkNUzQ
+    short-id: 33d8d13bbf075eda
+  servername: ldepta.shhgang.top
+  sni: ldepta.shhgang.top
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇳🇱NL-109.201.152.181-0195
+  type: ss
+  server: 109.201.152.181
+  port: 443
+  cipher: aes-128-cfb
+  password: shadowsocks
+- name: 🇦🇪AE-151.241.19.36-0119
+  type: ss
+  server: 151.241.19.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US-140.188.73.129-0255
+  type: ssr
+  server: ssr2.762988.xyz
+  port: 33336
+  cipher: chacha20-ietf
+  password: dongtaiwang.com
+  protocol: auth_chain_a
+  obfs: tls1.2_ticket_auth
+- name: 🇳🇱 荷兰 | NLD 2
+  type: vless
+  server: 167.172.35.223
+  port: 443
+  uuid: 40992c2a-513e-4837-9594-23411fd42afd
+  tls: false
+  udp: true
+  network: http
+  http-opts:
+    headers:
+      Host:
+      - store.steampowered.com
+    method: GET
+    path:
+    - /
+  client-fingerprint: chrome
+- name: 荷兰 (15)
+  type: vless
+  server: 163.172.213.174
+  port: 80
+  uuid: e73df646-1f62-41bf-8c50-653497d603d0
+  tls: false
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless/
+  servername: SC-TheNetherlands2.09vpn.com
+  sni: SC-TheNetherlands2.09vpn.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 🇨🇿 捷克 | CZE 2
+  type: vless
+  server: 144.31.174.2
+  port: 2083
+  uuid: 7933fe1d-c948-4bd5-87b7-b4ba530cf3c4
+  tls: true
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless-ws
+  servername: onecloudstream.com
+  client-fingerprint: firefox
+- name: 荷兰 (19)
+  type: vless
+  server: 50.7.41.56
+  port: 443
+  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  servername: data1.inboxlv.app
+  sni: data1.inboxlv.app
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 德国 (30)
+  type: ss
+  server: 8.209.119.13
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 德国 (36)
+  type: ss
+  server: 47.254.143.251
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 🇬🇧GB-142.202.51.22-0189
+  type: ss
+  server: 142.202.51.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧GB-38.114.120.221-0217
+  type: ss
+  server: 38.114.120.221
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 荷兰 (17)
+  type: vmess
+  server: 194.58.44.106
+  port: 443
+  uuid: 598395e6-f4e3-46fa-ba85-0a8e48c9d677
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: ws
+  ws-opts:
+    path: /api/v1/graphql
+    headers:
+      Host: cg1c13.waimaojd.com
+  servername: cg1c13.waimaojd.com
+  sni: cg1c13.waimaojd.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 荷兰 (22)
+  type: vless
+  server: sc-thenetherlands2.09vpn.com
+  port: 80
+  uuid: e73df646-1f62-41bf-8c50-653497d603d0
+  tls: false
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless/
+  servername: SC-TheNetherlands2.09vpn.com
+  sni: SC-TheNetherlands2.09vpn.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 英国 (7)
+  type: vmess
+  server: 57.129.132.223
+  port: 80
+  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
+  alterId: 0
+  cipher: auto
+  tls: false
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vmess/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 德国 (23)
+  type: ss
+  server: 8.211.56.98
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 德国 (52)
+  type: ss
+  server: 47.254.149.88
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 法国 009
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 德国 (14)
+  type: ss
+  server: 8.209.73.203
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 德国 (24)
+  type: ss
+  server: 8.220.81.25
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 德国 (38)
+  type: ss
+  server: 8.211.38.49
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 德国 (11)
+  type: vless
+  server: 191.44.118.152
+  port: 443
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
+    short-id: b07db271aacb7c23
+  servername: node-de.webstealing.cc
+  sni: node-de.webstealing.cc
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 荷兰 (26)
+  type: vless
+  server: data4.inboxlv.app
+  port: 443
+  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  servername: data4.inboxlv.app
+  sni: data4.inboxlv.app
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 荷兰 (18)
+  type: vless
+  server: data6.inboxlv.app
+  port: 443
+  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  servername: data6.inboxlv.app
+  sni: data6.inboxlv.app
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 德国 (16)
+  type: ss
+  server: 47.245.170.82
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 德国 (20)
+  type: ss
+  server: 8.209.72.224
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 德国 (37)
+  type: ss
+  server: 47.91.74.232
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 德国 (51)
+  type: ss
+  server: 8.209.117.187
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 德国 (13)
+  type: vless
+  server: leviko-de6079.shopingggg.ir
+  port: 443
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
+    short-id: b07db271aacb7c23
+  servername: node-de.webstealing.cc
+  sni: node-de.webstealing.cc
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 英国 (4)
+  type: ss
+  server: 141.98.101.179
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 🇳🇱NL-🚀@VPNine1
+  type: hysteria2
+  server: 153.52.144.31
+  port: 443
+  password: 00e78e31-8898-4bb9-a772-98338e9721c5
+  tls: false
+  skip-cert-verify: true
+  servername: netherlands.b240i4.apruxdomain.site
+- name: 德国 (19)
+  type: vless
+  server: 9.247.23.209
+  port: 443
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  sni: mother-earth.fyi
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇬🇧GB-82.38.31.210-0279
+  type: ss
+  server: 82.38.31.210
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.190-0161
+  type: ss
+  server: 82.38.31.190
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 英国 (6)
+  type: ss
+  server: 141.98.101.182
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 德国 (41)
+  type: ss
+  server: 47.254.128.109
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 德国 (15)
+  type: vless
+  server: edge.bookmai.com
+  port: 443
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  sni: mother-earth.fyi
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 🇳🇱[www.v2nodes.com] ss-NL-1394
+  type: ss
+  server: 82.38.31.201
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 德国 (43)
+  type: ss
+  server: 47.245.173.25
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 德国 (44)
+  type: ss
+  server: 47.254.174.203
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 德国 (45)
+  type: ss
+  server: 8.211.57.86
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 德国 (46)
+  type: ss
+  server: 8.209.80.18
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 🇳🇱NL-193.29.139.223-0131
+  type: ss
+  server: 193.29.139.223
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.212-0126
+  type: ss
+  server: 82.38.31.212
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 日本 (3)
+  type: ss
+  server: 149.22.87.241
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 荷兰 (12)
+  type: ss
+  server: 158.173.20.171
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 荷兰 (23)
+  type: vless
+  server: 31.77.13.166
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: A5D9W1U_YVaCPc6cA_geNgLmUDZfhUqGdDlfUd3qQww
+    short-id: d9bf3ab5fe0e4360
+  servername: lesson199.schoolpizorbz.xyz
+  sni: lesson199.schoolpizorbz.xyz
+  skip-cert-verify: true
+  client-fingerprint: qq
+  flow: xtls-rprx-vision
+- name: 🇬🇧GB-82.38.31.180-0137
+  type: ss
+  server: 82.38.31.180
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.202-0231
+  type: ss
+  server: 82.38.31.202
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 日本 (4)
+  type: ss
+  server: 149.22.87.204
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 日本 (5)
+  type: ss
+  server: 149.22.87.240
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 英国 (3)
+  type: ss
+  server: 141.98.101.178
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 英国 (5)
+  type: ss
+  server: 141.98.101.181
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 荷兰 (21)
+  type: vless
+  server: 48.102.202.183
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: Dtr_Vep-C3_LsBDGgwZ9sfBfpWcUp_SwMB_fnya5IDo
+    short-id: 5167e6149ceb3334
+  servername: lesson178.schoolpizorbz.xyz
+  sni: lesson178.schoolpizorbz.xyz
+  skip-cert-verify: true
+  client-fingerprint: qq
+  flow: xtls-rprx-vision
+- name: 荷兰 (20)
+  type: vless
+  server: 31.77.9.66
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: Ab7oAUxKPnFWCtz_KKs1iUgAZyV8-AxbBo6ojcngQjM
+    short-id: db0ba51484982eb2
+  servername: lesson36.schoolpizorbz.xyz
+  sni: lesson36.schoolpizorbz.xyz
+  skip-cert-verify: true
+  client-fingerprint: qq
+  flow: xtls-rprx-vision
+- name: 德国 (29)
+  type: ss
+  server: 47.254.143.169
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 乌克兰 003
+  type: vless
+  server: 85.90.217.42
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  tls: true
+  udp: true
+  network: tcp
+  servername: 85.90.217.42
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_5c94e12b
+  type: vmess
+  server: hu7dn4s-g04.jp02-e3-vm0.entry.fr0528.art
+  port: 11776
+  uuid: d687b024-a5cf-3433-8d06-1c99e2e28821
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_9b2895e1
+  type: vmess
+  server: oh4954j-g04.jp02-e3-vm0.entry.fr0528.art
+  port: 11776
+  uuid: d687b024-a5cf-3433-8d06-1c99e2e28821
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_ef535ea8
+  type: vmess
+  server: fdu5src-g05.jp07-sh-vm0.entry.fr0528.art
+  port: 28787
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵_github.com/Ruk1ng001_ba1d846e
+  type: vmess
+  server: fgu2sn1-g05.jp02-e3-vm0.entry.fr0528.art
+  port: 11777
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_f27ae94c
+  type: vmess
+  server: f4f2xrm-g05.jp07-sh-vm0.entry.fr0528.art
+  port: 28787
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_d755b8a5
+  type: vmess
+  server: fgu5sqy-g05.jp07-sh-vm0.entry.fr0528.art
+  port: 28787
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_1cf4e2c7
+  type: vmess
+  server: wdiypnc-g05.jp02-e3-vm0.entry.fr0528.art
+  port: 11777
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇯🇵JP-168.138.205.100-0254
+  type: ss
+  server: 168.138.205.100
+  port: 53758
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: 🇯🇵JP-168.138.205.100-0253
+  type: ss
+  server: jpa.123069.xyz
+  port: 53758
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: 德国 (32)
+  type: ss
+  server: 47.245.167.223
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_d1435699
+  type: vmess
+  server: w4fysl1-g05.jp07-sh-vm0.entry.fr0528.art
+  port: 28787
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_a6dcbdf0
+  type: vmess
+  server: qdi2slm-g05.jp02-e3-vm0.entry.fr0528.art
+  port: 11777
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_db2e9b88
+  type: vmess
+  server: hx7bqpj-g04.jp07-sh-vm0.entry.fr0528.art
+  port: 28786
+  uuid: d687b024-a5cf-3433-8d06-1c99e2e28821
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_616bfc67
+  type: vmess
+  server: fgu2xl1-g05.jp07-sh-vm0.entry.fr0528.art
+  port: 28787
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_5b0b07b1
+  type: vmess
+  server: q4u2ply-g05.jp07-sh-vm0.entry.fr0528.art
+  port: 28787
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_0c6acf1e
+  type: vmess
+  server: xgiysn1-g05.jp07-sh-vm0.entry.fr0528.art
+  port: 28787
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_bd1dcad6
+  type: vmess
+  server: ixzdb4s-g04.jp02-e3-vm0.entry.fr0528.art
+  port: 11776
+  uuid: d687b024-a5cf-3433-8d06-1c99e2e28821
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🤖]_github.com/Ruk1ng001_c45b997f
+  type: vmess
+  server: wdiyslc-g05.jp07-sh-vm0.entry.fr0528.art
+  port: 28787
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_d0c86dc5
+  type: vmess
+  server: fdu2xlm-g05.jp02-e3-vm0.entry.fr0528.art
+  port: 11777
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_f63f48f6
+  type: vmess
+  server: f4u5sry-g05.jp07-sh-vm0.entry.fr0528.art
+  port: 28787
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_c11d3019
+  type: vmess
+  server: ixzdq4k-g04.jp07-sh-vm0.entry.fr0528.art
+  port: 28786
+  uuid: d687b024-a5cf-3433-8d06-1c99e2e28821
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_b6240fd8
+  type: vmess
+  server: wdf2pr1-g05.jp07-sh-vm0.entry.fr0528.art
+  port: 28787
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_90f2483c
+  type: vmess
+  server: wdf5ory-g05.jp02-e3-vm0.entry.fr0528.art
+  port: 11777
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_3dadfbb9
+  type: vmess
+  server: xdf5sr1-g05.jp07-sh-vm0.entry.fr0528.art
+  port: 28787
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_35ee46fe
+  type: vmess
+  server: qgfyxqy-g05.jp05-h6-vm0.entry.fr0528.art
+  port: 46486
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_81c75c9f
+  type: vmess
+  server: huzdbxs-g04.jp02-e3-vm0.entry.fr0528.art
+  port: 11776
+  uuid: d687b024-a5cf-3433-8d06-1c99e2e28821
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_4af79a24
+  type: vmess
+  server: axa4n4j-g04.jp02-e3-vm0.entry.fr0528.art
+  port: 11776
+  uuid: d687b024-a5cf-3433-8d06-1c99e2e28821
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_525ce9ed
+  type: vmess
+  server: fgu2or1-g05.jp07-sh-vm0.entry.fr0528.art
+  port: 28787
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_3abf7e84
+  type: vmess
+  server: f4uysr1-g05.jp02-e3-vm0.entry.fr0528.art
+  port: 11777
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_e4eea8d4
+  type: vmess
+  server: fduysn1-g05.jp07-sh-vm0.entry.fr0528.art
+  port: 28787
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_3e2a1a06
+  type: vmess
+  server: wg35xq1-g05.jp07-sh-vm0.entry.fr0528.art
+  port: 28787
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_6836c19f
+  type: vmess
+  server: oha4q4j-g04.jp05-h6-vm0.entry.fr0528.art
+  port: 46485
+  uuid: d687b024-a5cf-3433-8d06-1c99e2e28821
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_78802ebd
+  type: vmess
+  server: x4u2xly-g05.jp05-h6-vm0.entry.fr0528.art
+  port: 46486
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_29b3a823
+  type: vmess
+  server: x4fyonm-g05.jp07-sh-vm0.entry.fr0528.art
+  port: 28787
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_af8d5dc1
+  type: vmess
+  server: fdf2pr1-g05.jp07-sh-vm0.entry.fr0528.art
+  port: 28787
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_1a12d25e
+  type: vmess
+  server: q4u2sl1-g05.jp02-e3-vm0.entry.fr0528.art
+  port: 11777
+  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵_github.com/Ruk1ng001_ad387179
+  type: vmess
+  server: auabq4j-g04.jp07-sh-vm0.entry.fr0528.art
+  port: 28786
+  uuid: d687b024-a5cf-3433-8d06-1c99e2e28821
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_dd5f150c
+  type: vmess
+  server: ixabbxk-g04.jp02-e3-vm0.entry.fr0528.art
+  port: 11776
+  uuid: d687b024-a5cf-3433-8d06-1c99e2e28821
+  alterId: 1
+  cipher: auto
+  tls: false
+  udp: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇬🇧GB-82.38.31.189-0124
+  type: ss
+  server: 82.38.31.189
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.194-0120
+  type: ss
+  server: 82.38.31.194
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.214-0170
+  type: ss
+  server: 82.38.31.214
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-178.83.185.156-0209
+  type: ss
+  server: 178.83.185.156
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 英国 (9)
+  type: ss
+  server: 82.38.31.162
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 荷兰 (30)
+  type: ss
+  server: 193.29.139.235
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 荷兰 (24)
+  type: vless
+  server: 31.77.13.2
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: I935dNNphFajETA83ynOilN61A0RRgzoZFF-6pZSu3Q
+    short-id: afd0d3b703f1ed70
+  servername: lesson67.schoolpizorbz.xyz
+  sni: lesson67.schoolpizorbz.xyz
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: 德国 (35)
+  type: ss
+  server: 47.254.169.3
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 德国 (55)
+  type: ss
+  server: 8.211.56.24
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 🇬🇧GB-82.38.31.193-0130
+  type: ss
+  server: 82.38.31.193
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱NL-193.29.139.147-0163
+  type: ss
+  server: 193.29.139.147
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.179-0128
+  type: ss
+  server: 82.38.31.179
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.48-0214
+  type: ss
+  server: 82.38.31.48
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇬🇧GB-82.38.31.47-0213
+  type: ss
+  server: 82.38.31.47
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 德国 (50)
+  type: ss
+  server: 8.209.106.54
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+- name: 德国 (59)
+  type: ss
+  server: 47.245.174.67
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: false
+  udp: true
+  skip-cert-verify: true
+proxy-groups:
+- name: ♻️ 自动选择
+  type: url-test
+  proxies: &id001
+  - 美国 (25)
+  - 美国 (28)
+  - 美国 (22)
+  - 美国 (24)
+  - 西班牙 007
+  - 美国+得克萨斯州达拉斯Cloudflare+Warp节点
+  - shadowsocks-1827963043
+  - shadowsocks-1827962976
+  - 美国 (21)
+  - shadowsocks-1870576345
+  - vless-2073264143
+  - 美国 (48)
+  - 美国 (19)
+  - 美国 (14)
+  - shadowsocks-1958949310
+  - vmess-1971566580
+  - shadowsocks-1959020483
+  - vmess-1971566605
+  - vmess-2008695027
+  - shadowsocks-1959021490
+  - shadowsocks-1959070404
+  - shadowsocks-1959022485
+  - shadowsocks-1959019494
+  - shadowsocks-1959049522
+  - shadowsocks-2075766067
+  - vless-2008695006
+  - vless-2008695914
+  - vmess-1973560016
+  - vmess-2074188242
+  - vless-2008695932
+  - vmess-2074696705
+  - shadowsocks-1959112349
+  - shadowsocks-1959048538
+  - 🇺🇸US-216.105.168.18-0181
+  - shadowsocks-1959049526
+  - vmess-1973560007
+  - vmess-1961344313
+  - shadowsocks-1959047521
+  - 🇺🇸US-38.121.43.225-0148
+  - vmess-1971566556
+  - 美国 (11)
+  - vmess-1973548005
+  - shadowsocks-1959069405
+  - vmess-2074188251
+  - vmess-1971566479
+  - shadowsocks-1959050518
+  - 美国 (16)
+  - 🇺🇸US-162.251.62.31-0158
+  - vmess-1987839140
+  - vmess-1961344262
+  - vmess-1961344297
+  - vmess-2074188250
+  - shadowsocks-1959069396
+  - shadowsocks-1958949299
+  - shadowsocks-1827147700
+  - 美国 (2)
+  - 🇺🇸US-172.111.38.72-0175
+  - 美国 (35)
+  - 美国 (34)
+  - 美国 (31)
+  - 🇺🇸US-38.128.66.32-0162
+  - 美国 (33)
+  - 美国 (37)
+  - 美国 (38)
+  - 🇺🇸US-38.91.100.39-0185
+  - 美国 432
+  - '@DeltaKroneckerGithub_3021_IPV4'
+  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  - 🇺🇸_US_美国_IPV4 (9)
+  - 美国 (32)
+  - 🇨🇦CA-51.79.49.116-0260
+  - 美国 (27)
+  - 🇨🇦CA-51.222.12.127-0223
+  - 美国 (29)
+  - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
+  - 🇺🇸 美国 | USA 11
+  - 加拿大 (3)
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 1
+  - 加拿大 (2)
+  - 🇺🇸 美国 | USA 9
+  - 🇺🇸US-15.204.233.41-0235
+  - 🇺🇸US-193.151.163.18-0109
+  - 🇪🇸ES-5.188.181.201-0248
+  - 🇪🇸ES-5.188.181.201-5736
+  - 🇪🇸ES-5.188.181.201-0229
+  - 🇺🇸US-179.255.132.69-5625
+  - 🇬🇧GB-198.244.202.215-0192
+  - 英国 (2)
+  - 英国
+  - 🇳🇱NL-109.201.152.181-0195
+  - 🇦🇪AE-151.241.19.36-0119
+  - 🇺🇸US-140.188.73.129-0255
+  - 🇳🇱 荷兰 | NLD 2
+  - 荷兰 (15)
+  - 🇨🇿 捷克 | CZE 2
+  - 荷兰 (19)
+  - 德国 (30)
+  - 德国 (36)
+  - 🇬🇧GB-142.202.51.22-0189
+  - 🇬🇧GB-38.114.120.221-0217
+  - 荷兰 (17)
+  - 荷兰 (22)
+  - 英国 (7)
+  - 德国 (23)
+  - 德国 (52)
+  - 法国 009
+  - 德国 (14)
+  - 德国 (24)
+  - 德国 (38)
+  - 德国 (11)
+  - 荷兰 (26)
+  - 荷兰 (18)
+  - 德国 (16)
+  - 德国 (20)
+  - 德国 (37)
+  - 德国 (51)
+  - 德国 (13)
+  - 英国 (4)
+  - 🇳🇱NL-🚀@VPNine1
+  - 德国 (19)
+  - 🇬🇧GB-82.38.31.210-0279
+  - 🇬🇧GB-82.38.31.190-0161
+  - 英国 (6)
+  - 德国 (41)
+  - 德国 (15)
+  - 🇳🇱[www.v2nodes.com] ss-NL-1394
+  - 德国 (43)
+  - 德国 (44)
+  - 德国 (45)
+  - 德国 (46)
+  - 🇳🇱NL-193.29.139.223-0131
+  - 🇬🇧GB-82.38.31.212-0126
+  - 日本 (3)
+  - 荷兰 (12)
+  - 荷兰 (23)
+  - 🇬🇧GB-82.38.31.180-0137
+  - 🇬🇧GB-82.38.31.202-0231
+  - 日本 (4)
+  - 日本 (5)
+  - 英国 (3)
+  - 英国 (5)
+  - 荷兰 (21)
+  - 荷兰 (20)
+  - 德国 (29)
+  - 乌克兰 003
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_5c94e12b
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_9b2895e1
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_ef535ea8
+  - 🔴🇯🇵_github.com/Ruk1ng001_ba1d846e
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_f27ae94c
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_d755b8a5
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_1cf4e2c7
+  - 🇯🇵JP-168.138.205.100-0254
+  - 🇯🇵JP-168.138.205.100-0253
+  - 德国 (32)
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_d1435699
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_a6dcbdf0
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_db2e9b88
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_616bfc67
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_5b0b07b1
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_0c6acf1e
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_bd1dcad6
+  - 🔴🇯🇵[🤖]_github.com/Ruk1ng001_c45b997f
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_d0c86dc5
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_f63f48f6
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_c11d3019
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_b6240fd8
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_90f2483c
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_3dadfbb9
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_35ee46fe
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_81c75c9f
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_4af79a24
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_525ce9ed
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_3abf7e84
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_e4eea8d4
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_3e2a1a06
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_6836c19f
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_78802ebd
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_29b3a823
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_af8d5dc1
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_1a12d25e
+  - 🔴🇯🇵_github.com/Ruk1ng001_ad387179
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_dd5f150c
+  - 🇬🇧GB-82.38.31.189-0124
+  - 🇬🇧GB-82.38.31.194-0120
+  - 🇬🇧GB-82.38.31.214-0170
+  - 🇬🇧GB-178.83.185.156-0209
+  - 英国 (9)
+  - 荷兰 (30)
+  - 荷兰 (24)
+  - 德国 (35)
+  - 德国 (55)
+  - 🇬🇧GB-82.38.31.193-0130
+  - 🇳🇱NL-193.29.139.147-0163
+  - 🇬🇧GB-82.38.31.179-0128
+  - 🇬🇧GB-82.38.31.48-0214
+  - 🇬🇧GB-82.38.31.47-0213
+  - 德国 (50)
+  - 德国 (59)
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+- name: 🔁 故障转移
+  type: fallback
+  proxies: *id001
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+- name: 🚀 节点选择
+  type: select
+  proxies:
+  - DIRECT
+  - ♻️ 自动选择
+  - 🔁 故障转移
+  - 🇺🇸 美国
+  - 🇪🇸 西班牙
+  - 🏳️ 其他
+  - 🇨🇦 加拿大
+  - 🇬🇧 英国
+  - 🇳🇱 荷兰
+  - 🇦🇪 阿联酋
+  - 🇨🇿 捷克
+  - 🇩🇪 德国
+  - 🇫🇷 法国
+  - 🇯🇵 日本
+  - 🇺🇦 乌克兰
+  - 美国 (25)
+  - 美国 (28)
+  - 美国 (22)
+  - 美国 (24)
+  - 西班牙 007
+  - 美国+得克萨斯州达拉斯Cloudflare+Warp节点
+  - shadowsocks-1827963043
+  - shadowsocks-1827962976
+  - 美国 (21)
+  - shadowsocks-1870576345
+  - vless-2073264143
+  - 美国 (48)
+  - 美国 (19)
+  - 美国 (14)
+  - shadowsocks-1958949310
+  - vmess-1971566580
+  - shadowsocks-1959020483
+  - vmess-1971566605
+  - vmess-2008695027
+  - shadowsocks-1959021490
+  - shadowsocks-1959070404
+  - shadowsocks-1959022485
+  - shadowsocks-1959019494
+  - shadowsocks-1959049522
+  - shadowsocks-2075766067
+  - vless-2008695006
+  - vless-2008695914
+  - vmess-1973560016
+  - vmess-2074188242
+  - vless-2008695932
+  - vmess-2074696705
+  - shadowsocks-1959112349
+  - shadowsocks-1959048538
+  - 🇺🇸US-216.105.168.18-0181
+  - shadowsocks-1959049526
+  - vmess-1973560007
+  - vmess-1961344313
+  - shadowsocks-1959047521
+  - 🇺🇸US-38.121.43.225-0148
+  - vmess-1971566556
+  - 美国 (11)
+  - vmess-1973548005
+  - shadowsocks-1959069405
+  - vmess-2074188251
+  - vmess-1971566479
+  - shadowsocks-1959050518
+  - 美国 (16)
+  - 🇺🇸US-162.251.62.31-0158
+  - vmess-1987839140
+  - vmess-1961344262
+  - vmess-1961344297
+  - vmess-2074188250
+  - shadowsocks-1959069396
+  - shadowsocks-1958949299
+  - shadowsocks-1827147700
+  - 美国 (2)
+  - 🇺🇸US-172.111.38.72-0175
+  - 美国 (35)
+  - 美国 (34)
+  - 美国 (31)
+  - 🇺🇸US-38.128.66.32-0162
+  - 美国 (33)
+  - 美国 (37)
+  - 美国 (38)
+  - 🇺🇸US-38.91.100.39-0185
+  - 美国 432
+  - '@DeltaKroneckerGithub_3021_IPV4'
+  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  - 🇺🇸_US_美国_IPV4 (9)
+  - 美国 (32)
+  - 🇨🇦CA-51.79.49.116-0260
+  - 美国 (27)
+  - 🇨🇦CA-51.222.12.127-0223
+  - 美国 (29)
+  - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
+  - 🇺🇸 美国 | USA 11
+  - 加拿大 (3)
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 1
+  - 加拿大 (2)
+  - 🇺🇸 美国 | USA 9
+  - 🇺🇸US-15.204.233.41-0235
+  - 🇺🇸US-193.151.163.18-0109
+  - 🇪🇸ES-5.188.181.201-0248
+  - 🇪🇸ES-5.188.181.201-5736
+  - 🇪🇸ES-5.188.181.201-0229
+  - 🇺🇸US-179.255.132.69-5625
+  - 🇬🇧GB-198.244.202.215-0192
+  - 英国 (2)
+  - 英国
+  - 🇳🇱NL-109.201.152.181-0195
+  - 🇦🇪AE-151.241.19.36-0119
+  - 🇺🇸US-140.188.73.129-0255
+  - 🇳🇱 荷兰 | NLD 2
+  - 荷兰 (15)
+  - 🇨🇿 捷克 | CZE 2
+  - 荷兰 (19)
+  - 德国 (30)
+  - 德国 (36)
+  - 🇬🇧GB-142.202.51.22-0189
+  - 🇬🇧GB-38.114.120.221-0217
+  - 荷兰 (17)
+  - 荷兰 (22)
+  - 英国 (7)
+  - 德国 (23)
+  - 德国 (52)
+  - 法国 009
+  - 德国 (14)
+  - 德国 (24)
+  - 德国 (38)
+  - 德国 (11)
+  - 荷兰 (26)
+  - 荷兰 (18)
+  - 德国 (16)
+  - 德国 (20)
+  - 德国 (37)
+  - 德国 (51)
+  - 德国 (13)
+  - 英国 (4)
+  - 🇳🇱NL-🚀@VPNine1
+  - 德国 (19)
+  - 🇬🇧GB-82.38.31.210-0279
+  - 🇬🇧GB-82.38.31.190-0161
+  - 英国 (6)
+  - 德国 (41)
+  - 德国 (15)
+  - 🇳🇱[www.v2nodes.com] ss-NL-1394
+  - 德国 (43)
+  - 德国 (44)
+  - 德国 (45)
+  - 德国 (46)
+  - 🇳🇱NL-193.29.139.223-0131
+  - 🇬🇧GB-82.38.31.212-0126
+  - 日本 (3)
+  - 荷兰 (12)
+  - 荷兰 (23)
+  - 🇬🇧GB-82.38.31.180-0137
+  - 🇬🇧GB-82.38.31.202-0231
+  - 日本 (4)
+  - 日本 (5)
+  - 英国 (3)
+  - 英国 (5)
+  - 荷兰 (21)
+  - 荷兰 (20)
+  - 德国 (29)
+  - 乌克兰 003
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_5c94e12b
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_9b2895e1
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_ef535ea8
+  - 🔴🇯🇵_github.com/Ruk1ng001_ba1d846e
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_f27ae94c
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_d755b8a5
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_1cf4e2c7
+  - 🇯🇵JP-168.138.205.100-0254
+  - 🇯🇵JP-168.138.205.100-0253
+  - 德国 (32)
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_d1435699
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_a6dcbdf0
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_db2e9b88
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_616bfc67
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_5b0b07b1
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_0c6acf1e
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_bd1dcad6
+  - 🔴🇯🇵[🤖]_github.com/Ruk1ng001_c45b997f
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_d0c86dc5
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_f63f48f6
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_c11d3019
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_b6240fd8
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_90f2483c
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_3dadfbb9
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_35ee46fe
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_81c75c9f
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_4af79a24
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_525ce9ed
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_3abf7e84
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_e4eea8d4
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_3e2a1a06
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_6836c19f
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_78802ebd
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_29b3a823
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_af8d5dc1
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_1a12d25e
+  - 🔴🇯🇵_github.com/Ruk1ng001_ad387179
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_dd5f150c
+  - 🇬🇧GB-82.38.31.189-0124
+  - 🇬🇧GB-82.38.31.194-0120
+  - 🇬🇧GB-82.38.31.214-0170
+  - 🇬🇧GB-178.83.185.156-0209
+  - 英国 (9)
+  - 荷兰 (30)
+  - 荷兰 (24)
+  - 德国 (35)
+  - 德国 (55)
+  - 🇬🇧GB-82.38.31.193-0130
+  - 🇳🇱NL-193.29.139.147-0163
+  - 🇬🇧GB-82.38.31.179-0128
+  - 🇬🇧GB-82.38.31.48-0214
+  - 🇬🇧GB-82.38.31.47-0213
+  - 德国 (50)
+  - 德国 (59)
+- name: 🇺🇸 美国
+  type: url-test
+  proxies:
+  - 美国 (25)
+  - 美国 (28)
+  - 美国 (22)
+  - 美国 (24)
+  - 美国+得克萨斯州达拉斯Cloudflare+Warp节点
+  - 美国 (21)
+  - 美国 (48)
+  - 美国 (19)
+  - 美国 (14)
+  - 🇺🇸US-216.105.168.18-0181
+  - 🇺🇸US-38.121.43.225-0148
+  - 美国 (11)
+  - 美国 (16)
+  - 🇺🇸US-162.251.62.31-0158
+  - 美国 (2)
+  - 🇺🇸US-172.111.38.72-0175
+  - 美国 (35)
+  - 美国 (34)
+  - 美国 (31)
+  - 🇺🇸US-38.128.66.32-0162
+  - 美国 (33)
+  - 美国 (37)
+  - 美国 (38)
+  - 🇺🇸US-38.91.100.39-0185
+  - 美国 432
+  - '@DeltaKroneckerGithub_3021_IPV4'
+  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  - 🇺🇸_US_美国_IPV4 (9)
+  - 美国 (32)
+  - 美国 (27)
+  - 美国 (29)
+  - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
+  - 🇺🇸 美国 | USA 11
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 1
+  - 🇺🇸 美国 | USA 9
+  - 🇺🇸US-15.204.233.41-0235
+  - 🇺🇸US-193.151.163.18-0109
+  - 🇺🇸US-179.255.132.69-5625
+  - 🇺🇸US-140.188.73.129-0255
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇪🇸 西班牙
+  type: url-test
+  proxies:
+  - 西班牙 007
+  - 🇪🇸ES-5.188.181.201-0248
+  - 🇪🇸ES-5.188.181.201-5736
+  - 🇪🇸ES-5.188.181.201-0229
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🏳️ 其他
+  type: url-test
+  proxies:
+  - shadowsocks-1827963043
+  - shadowsocks-1827962976
+  - shadowsocks-1870576345
+  - vless-2073264143
+  - shadowsocks-1958949310
+  - vmess-1971566580
+  - shadowsocks-1959020483
+  - vmess-1971566605
+  - vmess-2008695027
+  - shadowsocks-1959021490
+  - shadowsocks-1959070404
+  - shadowsocks-1959022485
+  - shadowsocks-1959019494
+  - shadowsocks-1959049522
+  - shadowsocks-2075766067
+  - vless-2008695006
+  - vless-2008695914
+  - vmess-1973560016
+  - vmess-2074188242
+  - vless-2008695932
+  - vmess-2074696705
+  - shadowsocks-1959112349
+  - shadowsocks-1959048538
+  - shadowsocks-1959049526
+  - vmess-1973560007
+  - vmess-1961344313
+  - shadowsocks-1959047521
+  - vmess-1971566556
+  - vmess-1973548005
+  - shadowsocks-1959069405
+  - vmess-2074188251
+  - vmess-1971566479
+  - shadowsocks-1959050518
+  - vmess-1987839140
+  - vmess-1961344262
+  - vmess-1961344297
+  - vmess-2074188250
+  - shadowsocks-1959069396
+  - shadowsocks-1958949299
+  - shadowsocks-1827147700
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇨🇦 加拿大
+  type: url-test
+  proxies:
+  - 🇨🇦CA-51.79.49.116-0260
+  - 🇨🇦CA-51.222.12.127-0223
+  - 加拿大 (3)
+  - 加拿大 (2)
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇬🇧 英国
+  type: url-test
+  proxies:
+  - 🇬🇧GB-198.244.202.215-0192
+  - 英国 (2)
+  - 英国
+  - 🇬🇧GB-142.202.51.22-0189
+  - 🇬🇧GB-38.114.120.221-0217
+  - 英国 (7)
+  - 英国 (4)
+  - 🇬🇧GB-82.38.31.210-0279
+  - 🇬🇧GB-82.38.31.190-0161
+  - 英国 (6)
+  - 🇬🇧GB-82.38.31.212-0126
+  - 🇬🇧GB-82.38.31.180-0137
+  - 🇬🇧GB-82.38.31.202-0231
+  - 英国 (3)
+  - 英国 (5)
+  - 🇬🇧GB-82.38.31.189-0124
+  - 🇬🇧GB-82.38.31.194-0120
+  - 🇬🇧GB-82.38.31.214-0170
+  - 🇬🇧GB-178.83.185.156-0209
+  - 英国 (9)
+  - 🇬🇧GB-82.38.31.193-0130
+  - 🇬🇧GB-82.38.31.179-0128
+  - 🇬🇧GB-82.38.31.48-0214
+  - 🇬🇧GB-82.38.31.47-0213
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇳🇱 荷兰
+  type: url-test
+  proxies:
+  - 🇳🇱NL-109.201.152.181-0195
+  - 🇳🇱 荷兰 | NLD 2
+  - 荷兰 (15)
+  - 荷兰 (19)
+  - 荷兰 (17)
+  - 荷兰 (22)
+  - 荷兰 (26)
+  - 荷兰 (18)
+  - 🇳🇱NL-🚀@VPNine1
+  - 🇳🇱[www.v2nodes.com] ss-NL-1394
+  - 🇳🇱NL-193.29.139.223-0131
+  - 荷兰 (12)
+  - 荷兰 (23)
+  - 荷兰 (21)
+  - 荷兰 (20)
+  - 荷兰 (30)
+  - 荷兰 (24)
+  - 🇳🇱NL-193.29.139.147-0163
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇦🇪 阿联酋
+  type: url-test
+  proxies:
+  - 🇦🇪AE-151.241.19.36-0119
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇨🇿 捷克
+  type: url-test
+  proxies:
+  - 🇨🇿 捷克 | CZE 2
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇩🇪 德国
+  type: url-test
+  proxies:
+  - 德国 (30)
+  - 德国 (36)
+  - 德国 (23)
+  - 德国 (52)
+  - 德国 (14)
+  - 德国 (24)
+  - 德国 (38)
+  - 德国 (11)
+  - 德国 (16)
+  - 德国 (20)
+  - 德国 (37)
+  - 德国 (51)
+  - 德国 (13)
+  - 德国 (19)
+  - 德国 (41)
+  - 德国 (15)
+  - 德国 (43)
+  - 德国 (44)
+  - 德国 (45)
+  - 德国 (46)
+  - 德国 (29)
+  - 德国 (32)
+  - 德国 (35)
+  - 德国 (55)
+  - 德国 (50)
+  - 德国 (59)
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇫🇷 法国
+  type: url-test
+  proxies:
+  - 法国 009
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇯🇵 日本
+  type: url-test
+  proxies:
+  - 日本 (3)
+  - 日本 (4)
+  - 日本 (5)
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_5c94e12b
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_9b2895e1
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_ef535ea8
+  - 🔴🇯🇵_github.com/Ruk1ng001_ba1d846e
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_f27ae94c
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_d755b8a5
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_1cf4e2c7
+  - 🇯🇵JP-168.138.205.100-0254
+  - 🇯🇵JP-168.138.205.100-0253
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_d1435699
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_a6dcbdf0
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_db2e9b88
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_616bfc67
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_5b0b07b1
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_0c6acf1e
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_bd1dcad6
+  - 🔴🇯🇵[🤖]_github.com/Ruk1ng001_c45b997f
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_d0c86dc5
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_f63f48f6
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_c11d3019
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_b6240fd8
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_90f2483c
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_3dadfbb9
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_35ee46fe
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_81c75c9f
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_4af79a24
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_525ce9ed
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_3abf7e84
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_e4eea8d4
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_3e2a1a06
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_6836c19f
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_78802ebd
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_29b3a823
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_af8d5dc1
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_1a12d25e
+  - 🔴🇯🇵_github.com/Ruk1ng001_ad387179
+  - 🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_dd5f150c
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇺🇦 乌克兰
+  type: url-test
+  proxies:
+  - 乌克兰 003
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🌍 国外媒体
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - ♻️ 自动选择
+  - 🔁 故障转移
+- name: 🤖 AI服务
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - ♻️ 自动选择
+  - 🔁 故障转移
+- name: 📲 电报消息
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - ♻️ 自动选择
+  - 🔁 故障转移
+- name: 🎯 全球直连
+  type: select
+  proxies:
+  - DIRECT
+  - 🚀 节点选择
+- name: 🛑 广告拦截
+  type: select
+  proxies:
+  - REJECT
+  - DIRECT
+- name: 🐟 漏网之鱼
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - DIRECT
+rules:
+- GEOSITE,category-ads-all,🛑 广告拦截
+- GEOIP,private,DIRECT,no-resolve
+- GEOSITE,private,DIRECT
+- GEOSITE,cn,DIRECT
+- GEOIP,cn,DIRECT
+- GEOSITE,openai,🤖 AI服务
+- GEOSITE,anthropic,🤖 AI服务
+- GEOSITE,google-gemini,🤖 AI服务
+- GEOSITE,category-ai-chat-!cn,🤖 AI服务
+- GEOSITE,youtube,🌍 国外媒体
+- GEOSITE,netflix,🌍 国外媒体
+- GEOSITE,disney,🌍 国外媒体
+- GEOSITE,hbo,🌍 国外媒体
+- GEOSITE,spotify,🌍 国外媒体
+- GEOSITE,bilibili,🎯 全球直连
+- GEOSITE,telegram,📲 电报消息
+- GEOSITE,twitter,🚀 节点选择
+- GEOSITE,google,🚀 节点选择
+- GEOSITE,github,🚀 节点选择
+- GEOSITE,geolocation-!cn,🚀 节点选择
+- GEOIP,telegram,📲 电报消息,no-resolve
+- MATCH,🐟 漏网之鱼
