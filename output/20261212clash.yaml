@@ -1,0 +1,2586 @@
+# FreeNodeMailer 每日可用节点 | 生成时间(北京时间) 2026-12-12 13:01:18
+mixed-port: 7890
+allow-lan: false
+bind-address: 127.0.0.1
+mode: rule
+log-level: info
+ipv6: true
+unified-delay: true
+tcp-concurrent: true
+find-process-mode: strict
+external-controller: 127.0.0.1:9097
+geodata-mode: true
+geodata-loader: standard
+geo-auto-update: true
+geo-update-interval: 168
+profile:
+  store-selected: true
+  store-fake-ip: true
+sniffer:
+  enable: true
+  sniff:
+    HTTP:
+      ports:
+      - 80
+      - 8080-8880
+      override-destination: true
+    TLS:
+      ports:
+      - 443
+      - 8443
+    QUIC:
+      ports:
+      - 443
+      - 8443
+  skip-domain:
+  - Mijia Cloud
+  - +.push.apple.com
+dns:
+  enable: true
+  listen: 127.0.0.1:1053
+  ipv6: true
+  respect-rules: true
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+  - '*.lan'
+  - '*.local'
+  - +.msftconnecttest.com
+  - +.msftncsi.com
+  - localhost.ptlogin2.qq.com
+  - +.qq.com
+  - +.wechat.com
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  nameserver:
+  - https://223.5.5.5/dns-query
+  - https://1.12.12.12/dns-query
+  proxy-server-nameserver:
+  - https://223.5.5.5/dns-query
+  - 223.5.5.5
+  nameserver-policy:
+    geosite:cn,private:
+    - https://223.5.5.5/dns-query
+    - 223.5.5.5
+    geosite:geolocation-!cn:
+    - https://1.12.12.12/dns-query
+    - tls://8.8.8.8:853
+proxies:
+- name: shadowsocks-2059002724
+  type: ss
+  server: 67.220.73.247
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: DGjtV63aPW3E
+  udp: true
+- name: vmess-1967807499
+  type: vmess
+  server: 162.251.61.46
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: vmess-1961344253
+  type: vmess
+  server: 38.64.138.135
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: vless-2117851927
+  type: vless
+  server: 154.40.137.87
+  port: 443
+  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+  tls: true
+  udp: true
+  network: tcp
+  reality-opts:
+    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
+    short-id: 93923204863bd5bd
+  servername: www.apple.com
+  client-fingerprint: safari
+  flow: xtls-rprx-vision
+- name: shadowsocks-2066778717
+  type: ss
+  server: 108.181.88.2
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 6yzcGxLalx0T
+  udp: true
+- name: vmess-2079106676
+  type: vmess
+  server: 38.128.66.212
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: 38.128.66.212
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: vmess-2095953727
+  type: vmess
+  server: 162.251.60.97
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: raw
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: vmess-1975435105
+  type: vmess
+  server: 38.64.138.187
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: vmess-1973560061
+  type: vmess
+  server: 38.128.66.241
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: vmess-2094353414
+  type: vmess
+  server: 38.128.66.249
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: shadowsocks-1959023489
+  type: ss
+  server: 67.220.73.178
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: shadowsocks-1959019486
+  type: ss
+  server: 38.64.138.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-216.106.178.169-0221
+  type: ss
+  server: 216.106.178.169
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: shadowsocks-1959069397
+  type: ss
+  server: 38.128.66.32
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: vless-2008695913
+  type: vless
+  server: 38.128.66.32
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  udp: true
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: shadowsocks-1827964140
+  type: ss
+  server: 138.197.141.58
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: vmess-1975435109
+  type: vmess
+  server: 38.91.100.16
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: vmess-2081189611
+  type: vmess
+  server: 172.111.38.246
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: vless-2116778765
+  type: vless
+  server: 38.125.120.177
+  port: 443
+  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
+  tls: true
+  udp: true
+  network: tcp
+  reality-opts:
+    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
+    short-id: 472c65f5eb2cec18
+  servername: www.apple.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: vless-2150168711
+  type: vless
+  server: 185.95.231.156
+  port: 443
+  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
+  tls: true
+  udp: true
+  network: tcp
+  reality-opts:
+    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+    short-id: a3a578ab
+  servername: www.apple.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: shadowsocks-1959070404
+  type: ss
+  server: 172.111.36.123
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: shadowsocks-1958949310
+  type: ss
+  server: 38.22.17.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: shadowsocks-1959022485
+  type: ss
+  server: 38.22.17.219
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: shadowsocks-1827147479
+  type: ss
+  server: 137.184.174.93
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: vless-2150223049
+  type: vless
+  server: 47.253.226.114
+  port: 443
+  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  tls: true
+  udp: true
+  network: tcp
+  reality-opts:
+    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
+    short-id: ''
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: shadowsocks-1959049526
+  type: ss
+  server: 38.22.17.214
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: vless-2008695006
+  type: vless
+  server: 38.121.43.108
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  udp: true
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: shadowsocks-1827147377
+  type: ss
+  server: 15.204.247.244
+  port: 4444
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  udp: true
+- name: shadowsocks-1959020488
+  type: ss
+  server: 38.121.43.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-198.98.53.130-0276
+  type: ss
+  server: 198.98.53.130
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
+- name: shadowsocks-2049963432
+  type: ss
+  server: 40.160.86.43
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: vmess-2074696747
+  type: vmess
+  server: 38.22.17.251
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: vmess-1971566501
+  type: vmess
+  server: 172.111.36.137
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: shadowsocks-1959069405
+  type: ss
+  server: 167.88.63.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: vmess-2070763240
+  type: vmess
+  server: 38.22.17.197
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: vmess-2078106123
+  type: vmess
+  server: 172.111.36.253
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: 172.111.36.253
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: shadowsocks-1870576149
+  type: ss
+  server: 98.98.79.198
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: shadowsocks-2049963430
+  type: ss
+  server: 135.148.42.13
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: 美国 262
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  client-fingerprint: chrome
+- name: 美国 270
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  client-fingerprint: chrome
+- name: shadowsocks-1959047521
+  type: ss
+  server: 38.121.43.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: vmess-2086636219
+  type: vmess
+  server: 172.111.36.244
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: vmess-2070763241
+  type: vmess
+  server: 167.88.63.37
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: vmess-1961344250
+  type: vmess
+  server: 172.111.36.126
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇺🇸US-138.197.89.234-0218
+  type: ss
+  server: 138.197.89.234
+  port: 28960
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+- name: 🇺🇸US-15.204.247.244-0250
+  type: ss
+  server: 15.204.247.244
+  port: 443
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+- name: 🇺🇸US-169.197.141.159-1109
+  type: vmess
+  server: 169.197.141.159
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: avgobeat.org
+  servername: avgobeat.org
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 美国 261
+  type: vmess
+  server: 67.220.85.46
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: aes-128-gcm
+  udp: true
+  network: tcp
+  client-fingerprint: chrome
+- name: 🇺🇸US-38.91.100.39-0206
+  type: ss
+  server: 38.91.100.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 美国 267
+  type: vmess
+  server: 38.91.107.49
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  client-fingerprint: chrome
+- name: 🇺🇸US-15.204.246.132-0251
+  type: ss
+  server: 15.204.246.132
+  port: 7307
+  cipher: aes-256-gcm
+  password: FoOiGlkAA9yPEGP
+- name: 🇺🇸US-154.9.249.77-1776
+  type: vmess
+  server: 154.9.249.77
+  port: 20244
+  uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /b085d8e6
+    headers:
+      Host: 154.9.249.77
+  servername: 154.9.249.77
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 | USA 23
+  type: anytls
+  server: 72.249.200.68
+  port: 8443
+  password: afacef5b14b6e315f63a996d
+  udp: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_6737b60e
+  type: ss
+  server: 16.216.65.71
+  port: 2096
+  cipher: 2022-blake3-aes-256-gcm
+  password: AOi5jxhye6vphDseK5nDKS5yw1DBwnFyMTAoXEeXn/0=
+- name: 美国 225
+  type: vless
+  server: 38.107.236.166
+  port: 8443
+  uuid: 48572af1-d091-457b-a86e-4a457e99927f
+  tls: true
+  udp: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: 3h-unitedstates3.09vpn.com
+    path: /vless/
+  servername: 3h-unitedstates3.09vpn.com
+  skip-cert-verify: true
+  packet-encoding: xudp
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 | USA 12
+  type: vmess
+  server: 107.172.3.234
+  port: 8443
+  uuid: f05aa8f7-2dea-41d8-abbe-425de0eca7dd
+  alterId: 0
+  cipher: auto
+  tls: false
+  udp: true
+  network: ws
+  ws-opts:
+    path: /609f98eb5e487534
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 🇺🇸US-45.86.51.18-0137
+  type: ss
+  server: 45.86.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 美国 223
+  type: vmess
+  server: 84.17.41.2
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  client-fingerprint: chrome
+- name: 🇺🇸US-193.151.160.18-0184
+  type: ss
+  server: 193.151.160.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇪AE-151.241.19.36-0140
+  type: ss
+  server: 151.241.19.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱NL-108.181.124.226-0142
+  type: ss
+  server: 108.181.124.226
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 6daLqV3AjUb3
+- name: 🇦🇪AE-151.241.19.29-0144
+  type: ss
+  server: 151.241.19.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱[www.v2nodes.com] ss-NL-1389
+  type: ss
+  server: 108.181.122.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: CJmTCCx7Ltud
+- name: 🇪🇸ES-5.188.181.201-5600
+  type: ss
+  server: 5.188.181.201
+  port: 9011
+  cipher: aes-256-cfb
+  password: M3t2ZEQcMGRWBjRa
+- name: 🇬🇧GB-82.38.31.46-0240
+  type: ss
+  server: 82.38.31.46
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇪🇸ES-5.188.181.201-0234 | 0.455MB
+  type: ss
+  server: 5.188.181.201
+  port: 9029
+  cipher: aes-256-cfb
+  password: dU3DSNS8wYPXzEKw
+- name: 美国 328
+  type: vless
+  server: 152.228.162.19
+  port: 80
+  uuid: 5ce84688-f535-46ad-a512-37b17becf6ea
+  tls: false
+  network: ws
+  ws-opts:
+    headers:
+      Host: akamaized.net
+    path: /vless/
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇬🇧GB-82.38.31.189-0163
+  type: ss
+  server: 82.38.31.189
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-94.156.250.148-0252
+  type: ss
+  server: 94.156.250.148
+  port: 7001
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+- name: 🇬🇧GB-178.83.185.156-0235
+  type: ss
+  server: 178.83.185.156
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇩🇪_德国 (31)
+  type: hysteria2
+  server: 217.60.94.247
+  port: 443
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  udp: true
+  servername: dc1.evilnet.lat
+  sni: dc1.evilnet.lat
+  skip-cert-verify: false
+- name: 🇪🇸ES-5.188.181.201-0256
+  type: ss
+  server: 5.188.181.201
+  port: 9030
+  cipher: aes-256-cfb
+  password: GeregetR8cvQHzYr
+- name: 🇬🇧GB-82.38.31.184-0154
+  type: ss
+  server: 82.38.31.184
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱NL-109.201.152.181-0159
+  type: ss
+  server: 109.201.152.181
+  port: 443
+  cipher: aes-128-cfb
+  password: shadowsocks
+- name: 🇳🇱NL-193.29.139.198-0143
+  type: ss
+  server: 193.29.139.198
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.214-0146
+  type: ss
+  server: 82.38.31.214
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱[www.v2nodes.com] vless-NL-1
+  type: vless
+  server: 31.77.131.6
+  port: 443
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  tls: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: nl6.mmgse.dynv6.net
+    path: /e7b3f2a1
+  servername: nl6.mmgse.dynv6.net
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+- name: 🇬🇧[www.v2nodes.com] ss-GB-1625
+  type: ss
+  server: 66.163.117.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+- name: 🇬🇧GB-82.38.31.190-0179
+  type: ss
+  server: 82.38.31.190
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.162-0238
+  type: ss
+  server: 82.38.31.162
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇬🇧GB-82.38.31.176-0261
+  type: ss
+  server: 82.38.31.176
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.218-0283
+  type: ss
+  server: 82.38.31.218
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇩🇪[www.v2nodes.com] ss-DE-1625
+  type: ss
+  server: 136.176.66.193
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: SWBJ2eOCrLJkAAA
+- name: 🇬🇧GB-82.38.31.205-0166
+  type: ss
+  server: 82.38.31.205
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.203-0175
+  type: ss
+  server: 82.38.31.203
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.48-0237
+  type: ss
+  server: 82.38.31.48
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇩🇪_德国 (5)
+  type: vless
+  server: 179.254.166.3
+  port: 443
+  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
+  tls: true
+  udp: true
+  network: grpc
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  servername: graphregion.cleanfoodshop.org
+  sni: graphregion.cleanfoodshop.org
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇩🇪_德国 (28)
+  type: hysteria2
+  server: dc1.evilnet.lat
+  port: 443
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  udp: true
+  servername: dc1.evilnet.lat
+  sni: dc1.evilnet.lat
+  skip-cert-verify: false
+- name: 🇳🇱NL-193.29.139.168-0148
+  type: ss
+  server: 193.29.139.168
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: QCXDxuDlTTMD7jtgHUjIoj
+- name: 🇬🇧GB-82.38.31.181-0170
+  type: ss
+  server: 82.38.31.181
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.208-0153
+  type: ss
+  server: 82.38.31.208
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱NL-193.29.139.223-0167
+  type: ss
+  server: 193.29.139.223
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.179-0162
+  type: ss
+  server: 82.38.31.179
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.35-0239
+  type: ss
+  server: 82.38.31.35
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇬🇧GB-82.38.31.47-0234
+  type: ss
+  server: 82.38.31.47
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇬🇧GB-82.38.31.61-0229
+  type: ss
+  server: 82.38.31.61
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇬🇧GB-82.38.31.66-0231
+  type: ss
+  server: 82.38.31.66
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇬🇧GB-82.38.31.178-0157
+  type: ss
+  server: 82.38.31.178
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 英国 025
+  type: ss
+  server: 82.38.31.180
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: false
+  network: tcp
+  skip-cert-verify: false
+- name: 🇬🇧GB-82.38.31.191-0164
+  type: ss
+  server: 82.38.31.191
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.219-0265
+  type: ss
+  server: 82.38.31.219
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.217-0149
+  type: ss
+  server: 82.38.31.217
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-146.70.61.37-0217
+  type: ss
+  server: 146.70.61.37
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇬🇧GB-82.38.31.206-0171
+  type: ss
+  server: 82.38.31.206
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧GB-82.38.31.62-0233
+  type: ss
+  server: 82.38.31.62
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇮🇹[www.v2nodes.com] ss-IT-1623
+  type: ss
+  server: 57.131.27.21
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 🇫🇷FR-167.17.64.22-0232
+  type: ss
+  server: 167.17.64.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪DE-57.129.113.16-0243
+  type: ss
+  server: 57.129.113.16
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+- name: 🇨🇭[www.v2nodes.com] ss-CH-1625
+  type: ss
+  server: 79.127.184.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦CA-51.222.141.125-0253
+  type: ss
+  server: 51.222.141.125
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+- name: 🇨🇭CH-23.166.88.127-0227
+  type: ss
+  server: 23.166.88.127
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵_日本 (4)
+  type: vless
+  server: 116.206.93.33
+  port: 443
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  flow: xtls-rprx-vision
+- name: 🇯🇵[www.v2nodes.com] ss-JP-1625
+  type: ss
+  server: 8.211.174.60
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵[www.v2nodes.com] ss-JP-1625... 3
+  type: ss
+  server: 8.216.9.151
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵[www.v2nodes.com] ss-JP-1625... 4
+  type: ss
+  server: 8.216.18.167
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵[www.v2nodes.com] ss-JP-1625... 7
+  type: ss
+  server: 8.216.9.154
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵[www.v2nodes.com] ss-JP-1625... 24
+  type: ss
+  server: 8.216.3.160
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇨🇭CH-79.127.184.104-0225
+  type: ss
+  server: 79.127.184.104
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵[www.v2nodes.com] ss-JP-1625... 1
+  type: ss
+  server: 8.209.245.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵[www.v2nodes.com] ss-JP-1625... 2
+  type: ss
+  server: 8.216.16.102
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵[www.v2nodes.com] ss-JP-1625... 8
+  type: ss
+  server: 8.216.18.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵[www.v2nodes.com] ss-JP-1625... 13
+  type: ss
+  server: 8.211.130.59
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵[www.v2nodes.com] ss-JP-1625... 15
+  type: ss
+  server: 47.74.17.125
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵[www.v2nodes.com] ss-JP-1625... 22
+  type: ss
+  server: 8.216.17.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵[www.v2nodes.com] ss-JP-1625... 16
+  type: ss
+  server: 8.216.9.217
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵[www.v2nodes.com] ss-JP-1625... 19
+  type: ss
+  server: 47.74.18.249
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 英国 024
+  type: ss
+  server: 82.38.31.212
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: false
+  network: tcp
+  skip-cert-verify: false
+- name: 🇩🇪[www.v2nodes.com] vless-DE-1... 6
+  type: vless
+  server: 179.254.166.8
+  port: 443
+  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
+  tls: true
+  udp: true
+  network: grpc
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  servername: rankbackoff.cleanfoodshop.org
+  client-fingerprint: firefox
+- name: 🇫🇮_芬兰 (3)
+  type: vless
+  server: fin6.starmy.store
+  port: 443
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: 2ps91pazzkPu0OEsaBfxc6HRrYGQyBc3xiSyIWWkDVw
+    short-id: a1de153fb7a7709c
+  servername: fin6.starmy.store
+  sni: fin6.starmy.store
+  skip-cert-verify: false
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+- name: 🇸🇪SE-138.199.55.243-0208
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇸ES-108.181.121.170-0242
+  type: ss
+  server: 108.181.121.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+- name: 🇬🇧GB-141.98.101.182-0269
+  type: ss
+  server: 141.98.101.182
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇬🇧GB-141.98.101.179-0271
+  type: ss
+  server: 141.98.101.179
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇸🇪[www.v2nodes.com] vless-SE-1... 3
+  type: vless
+  server: 138.124.86.230
+  port: 48115
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  tls: true
+  udp: true
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+  servername: 138-124-86-230.sslip.io
+  client-fingerprint: firefox
+- name: 🇬🇧GB-141.98.101.181-0270
+  type: ss
+  server: 141.98.101.181
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_62fabdae
+  type: vless
+  server: 89.150.40.253
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  udp: true
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7b9452553f64
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  servername: c2a3fcg.de27.hopnode.icu
+  sni: c2a3fcg.de27.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇹🇼_TW_台湾_IPV4 (2)
+  type: anytls
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 🇺🇸US-179.255.132.69-5591
+  type: trojan
+  server: 179.255.132.69
+  port: 443
+  password: humanity
+  tls: true
+  udp: true
+  servername: www.cordweave.com
+  client-fingerprint: chrome
+- name: 🇺🇸_美国 (10)
+  type: vless
+  server: 179.254.94.184
+  port: 443
+  uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
+    short-id: e6052385636f0700
+  servername: www.bing.com
+  sni: www.bing.com
+  skip-cert-verify: false
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+- name: 🇭🇰 香港 | HKG 7
+  type: anytls
+  server: 56481.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  skip-cert-verify: true
+  servername: images.ctfassets.net
+  client-fingerprint: chrome
+- name: U⚪🏳️ukn_dokng.com_31571c1e
+  type: vmess
+  server: 172.67.190.164
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    headers:
+      HOST: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
+  h2-opts: {}
+  http-opts: {}
+  servername: guanwang.awsno.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 🇰🇷KR-132.145.80.230-1093
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: kr02.a0a.xyz
+  servername: kr02.a0a.xyz
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 🇩🇪_德国 (20)
+  type: vless
+  server: 35752dr.es1.hopnode.icu
+  port: 25330
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
+  servername: 35752dr.es1.hopnode.icu
+  sni: 35752dr.es1.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇺🇸US-140.188.73.129-0264
+  type: ssr
+  server: ssr2.762988.xyz
+  port: 33336
+  cipher: chacha20-ietf
+  password: dongtaiwang.com
+  protocol: auth_chain_a
+  obfs: tls1.2_ticket_auth
+- name: 🇺🇸_美国 (32)
+  type: trojan
+  server: 157.254.38.210
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  tls: true
+  udp: true
+  servername: hk.catxstar.com
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇺🇸_美国 (15)
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  tls: true
+  udp: true
+  servername: hk.catxstar.com
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 以色列 001
+  type: vmess
+  server: 149.88.23.202
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  client-fingerprint: chrome
+- name: 以色列 002
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  client-fingerprint: chrome
+- name: 🇸🇬SG-149.88.107.74-0210
+  type: ss
+  server: 149.88.107.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬SG-149.88.106.73-0222
+  type: ss
+  server: 149.88.106.73
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬SG-149.88.106.74-0219
+  type: ss
+  server: 149.88.106.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬SG-8.222.172.146-1119
+  type: vmess
+  server: 8.222.172.146
+  port: 54327
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /pages
+    headers:
+      Host: 8.222.172.146
+  servername: 8.222.172.146
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 🇷🇺_俄罗斯 (91)
+  type: vless
+  server: brookhaven.moltex.click
+  port: 443
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  tls: true
+  udp: true
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.wifi.v1
+  servername: brookhaven.moltex.click
+  sni: brookhaven.moltex.click
+  skip-cert-verify: false
+  alpn:
+  - h2
+  client-fingerprint: chrome
+- name: 🇸🇪_瑞典
+  type: vless
+  server: 48.102.143.203
+  port: 8443
+  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: 1dA7Af_xJu6uwN93twu_q7HJTfzc83y2Q5hD3VCdnwk
+    short-id: a1b2c3d4e5f601
+  servername: www.oxaeprivett.online
+  sni: www.oxaeprivett.online
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_1eb50e96
+  type: anytls
+  server: er8u54dh.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  udp: true
+  skip-cert-verify: true
+  servername: px.ads.linkedin.com
+  client-fingerprint: chrome
+- name: 🇷🇺_俄罗斯 (78)
+  type: vless
+  server: sienna.merlano.monster
+  port: 443
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  tls: true
+  udp: true
+  network: ws
+  ws-opts:
+    path: /api/de4/stream
+    headers:
+      Host: sienna.merlano.monster
+  servername: sienna.merlano.monster
+  sni: sienna.merlano.monster
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+- name: U⚪🏳️ukn_dokng.com_d2e3450c
+  type: vmess
+  server: 188.114.99.137
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  tls: true
+  udp: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
+  servername: guanwang.awsno.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 🇷🇺_俄罗斯 (113)
+  type: vless
+  server: spindle.filnex.baby
+  port: 443
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  tls: true
+  udp: true
+  network: ws
+  ws-opts:
+    path: /api/de5/stream
+    headers:
+      Host: elderglade.elvano.website
+  servername: elderglade.elvano.website
+  sni: elderglade.elvano.website
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+- name: 🇩🇪[www.v2nodes.com] vless-DE-1... 4
+  type: vless
+  server: 179.254.166.6
+  port: 443
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+  tls: true
+  udp: true
+  network: grpc
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  servername: voucherportal.cleanfoodshop.org
+  client-fingerprint: firefox
+- name: U⚪🇩🇪ukn[🤖💬🔮🧩]_dokng.com_fc1aa0c2
+  type: vless
+  server: mskmmg.dynv6.net
+  port: 443
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  tls: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: mskmmg.dynv6.net
+    path: /ws-msk-de
+  servername: mskmmg.dynv6.net
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+- name: 🇯🇵JP-84.247.155.196-0279
+  type: ss
+  server: 84.247.155.196
+  port: 80
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+- name: 🇳🇱_荷兰 (7)
+  type: vless
+  server: 76574ct.nl8.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
+    short-id: 2ca59bdc5121f921
+  servername: 76574ct.nl8.h1clayd.click
+  sni: 76574ct.nl8.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: safari
+- name: 🇩🇪[www.v2nodes.com] ss-DE-1602
+  type: ss
+  server: 185.176.204.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇿🇦ZA-102.37.156.224-0244
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+- name: D🔴🇮🇹hos[🤖💬🔮🎵]_dokng.com_ed4de7bb
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: false
+  udp: true
+  skip-cert-verify: false
+- name: 🇷🇺_俄罗斯 (115)
+  type: vless
+  server: mintleaf.moltex.click
+  port: 443
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  tls: true
+  udp: true
+  network: ws
+  ws-opts:
+    path: /api/de4/stream
+    headers:
+      Host: mintleaf.moltex.click
+  servername: mintleaf.moltex.click
+  sni: mintleaf.moltex.click
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+- name: 🇺🇸 美国 | USA 7
+  type: vmess
+  server: 172.245.106.236
+  port: 23567
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  alterId: 0
+  cipher: auto
+  tls: false
+  udp: true
+  network: http
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  skip-cert-verify: true
+  alpn:
+  - ''
+  client-fingerprint: chrome
+- name: 🇷🇺_俄罗斯 (24)
+  type: vless
+  server: ug6luxsp.edgecdn.pro
+  port: 443
+  uuid: c84c315a-30a1-4080-9db7-9a2bcdaf72b2
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: HNWITFJIXnw95R_sAmdPPV80FJ-flx0CN9Nk7EO9WWE
+  servername: wl3.milas.top
+  sni: wl3.milas.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: C🟠🇵🇱hos[🤖💬🔮🧩]_dokng.com_9a51f8f3
+  type: vless
+  server: 45.92.143.22
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: 1463e3da6fb051f8
+  servername: 95e489t.pl17.hopnode.icu
+  sni: 95e489t.pl17.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_ed9e5a0d
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: false
+  udp: true
+  skip-cert-verify: false
+- name: D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_c23341c5
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: false
+  udp: true
+  skip-cert-verify: false
+- name: D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_8c1c6b5a
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: false
+  udp: true
+  skip-cert-verify: false
+- name: 🇳🇱_荷兰
+  type: vless
+  server: 8cc3e3t.us12.safetunn.shop
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
+  servername: 8cc3e3t.us12.safetunn.shop
+  sni: 8cc3e3t.us12.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: D🔴🇮🇹hos[🤖💬🔮🎵]_dokng.com_01776833
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: false
+  udp: true
+  skip-cert-verify: false
+- name: D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_9f940a28
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: false
+  udp: true
+  skip-cert-verify: false
+- name: 🇳🇱_荷兰 (4)
+  type: vless
+  server: a67a39g.us12.safetunn.shop
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  udp: true
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 27275890f08a
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
+  servername: a67a39g.us12.safetunn.shop
+  sni: a67a39g.us12.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_e0e3bc52
+  type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: false
+  udp: true
+  skip-cert-verify: false
+- name: 🇮🇳_印度 (2)
+  type: vless
+  server: xray-dmr3b3hy-calm-maple-7.cloady.io
+  port: 443
+  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+  tls: true
+  udp: true
+  network: ws
+  ws-opts:
+    path: /0175469f14317d82
+  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+  sni: xray-dmr3b3hy-calm-maple-7.cloady.io
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇷🇺_俄罗斯 (96)
+  type: vless
+  server: 80.66.79.158
+  port: 443
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+    short-id: ec25ece1e3a2ca63
+  servername: 90ac46t.msk1.safetunn.shop
+  sni: 90ac46t.msk1.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_444fcb7f
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: false
+  udp: true
+  skip-cert-verify: false
+- name: D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_8817c7e2
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: false
+  udp: true
+  skip-cert-verify: false
+- name: D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_79faec8a
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: false
+  udp: true
+  skip-cert-verify: false
+- name: 🇺🇸_US_美国_IPV4 (7)
+  type: vmess
+  server: 104.18.42.163
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+- name: C🟠🇺🇸hos[🤖💬🔮🎵]_dokng.com_1d2afe0c
+  type: vless
+  server: 196.196.148.234
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  udp: true
+  reality-opts:
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
+  servername: 8cc3e3t.us12.safetunn.shop
+  sni: 8cc3e3t.us12.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇯🇵[www.v2nodes.com] ss-JP-1625... 14
+  type: ss
+  server: 8.216.6.223
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇺🇸 美国 | USA
+  type: vless
+  server: 94.228.173.144
+  port: 39673
+  uuid: 27e9398f-9967-45e1-a4ed-c4b2aeb64f68
+  tls: true
+  udp: true
+  network: tcp
+  reality-opts:
+    public-key: aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc
+    short-id: 89e0494514ec
+  servername: oracle.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+proxy-groups:
+- name: ♻️ 自动选择
+  type: url-test
+  proxies: &id001
+  - shadowsocks-2059002724
+  - vmess-1967807499
+  - vmess-1961344253
+  - vless-2117851927
+  - shadowsocks-2066778717
+  - vmess-2079106676
+  - vmess-2095953727
+  - vmess-1975435105
+  - vmess-1973560061
+  - vmess-2094353414
+  - shadowsocks-1959023489
+  - shadowsocks-1959019486
+  - 🇺🇸US-216.106.178.169-0221
+  - shadowsocks-1959069397
+  - vless-2008695913
+  - shadowsocks-1827964140
+  - vmess-1975435109
+  - vmess-2081189611
+  - vless-2116778765
+  - vless-2150168711
+  - shadowsocks-1959070404
+  - shadowsocks-1958949310
+  - shadowsocks-1959022485
+  - shadowsocks-1827147479
+  - vless-2150223049
+  - shadowsocks-1959049526
+  - vless-2008695006
+  - shadowsocks-1827147377
+  - shadowsocks-1959020488
+  - 🇺🇸US-198.98.53.130-0276
+  - shadowsocks-2049963432
+  - vmess-2074696747
+  - vmess-1971566501
+  - shadowsocks-1959069405
+  - vmess-2070763240
+  - vmess-2078106123
+  - shadowsocks-1870576149
+  - shadowsocks-2049963430
+  - 美国 262
+  - 美国 270
+  - shadowsocks-1959047521
+  - vmess-2086636219
+  - vmess-2070763241
+  - vmess-1961344250
+  - 🇺🇸US-138.197.89.234-0218
+  - 🇺🇸US-15.204.247.244-0250
+  - 🇺🇸US-169.197.141.159-1109
+  - 美国 261
+  - 🇺🇸US-38.91.100.39-0206
+  - 美国 267
+  - 🇺🇸US-15.204.246.132-0251
+  - 🇺🇸US-154.9.249.77-1776
+  - 🇺🇸 美国 | USA 23
+  - C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_6737b60e
+  - 美国 225
+  - 🇺🇸 美国 | USA 12
+  - 🇺🇸US-45.86.51.18-0137
+  - 美国 223
+  - 🇺🇸US-193.151.160.18-0184
+  - 🇦🇪AE-151.241.19.36-0140
+  - 🇳🇱NL-108.181.124.226-0142
+  - 🇦🇪AE-151.241.19.29-0144
+  - 🇳🇱[www.v2nodes.com] ss-NL-1389
+  - 🇪🇸ES-5.188.181.201-5600
+  - 🇬🇧GB-82.38.31.46-0240
+  - 🇪🇸ES-5.188.181.201-0234 | 0.455MB
+  - 美国 328
+  - 🇬🇧GB-82.38.31.189-0163
+  - 🇬🇧GB-94.156.250.148-0252
+  - 🇬🇧GB-178.83.185.156-0235
+  - 🇩🇪_德国 (31)
+  - 🇪🇸ES-5.188.181.201-0256
+  - 🇬🇧GB-82.38.31.184-0154
+  - 🇳🇱NL-109.201.152.181-0159
+  - 🇳🇱NL-193.29.139.198-0143
+  - 🇬🇧GB-82.38.31.214-0146
+  - 🇳🇱[www.v2nodes.com] vless-NL-1
+  - 🇬🇧[www.v2nodes.com] ss-GB-1625
+  - 🇬🇧GB-82.38.31.190-0179
+  - 🇬🇧GB-82.38.31.162-0238
+  - 🇬🇧GB-82.38.31.176-0261
+  - 🇬🇧GB-82.38.31.218-0283
+  - 🇩🇪[www.v2nodes.com] ss-DE-1625
+  - 🇬🇧GB-82.38.31.205-0166
+  - 🇬🇧GB-82.38.31.203-0175
+  - 🇬🇧GB-82.38.31.48-0237
+  - 🇩🇪_德国 (5)
+  - 🇩🇪_德国 (28)
+  - 🇳🇱NL-193.29.139.168-0148
+  - 🇬🇧GB-82.38.31.181-0170
+  - 🇬🇧GB-82.38.31.208-0153
+  - 🇳🇱NL-193.29.139.223-0167
+  - 🇬🇧GB-82.38.31.179-0162
+  - 🇬🇧GB-82.38.31.35-0239
+  - 🇬🇧GB-82.38.31.47-0234
+  - 🇬🇧GB-82.38.31.61-0229
+  - 🇬🇧GB-82.38.31.66-0231
+  - 🇬🇧GB-82.38.31.178-0157
+  - 英国 025
+  - 🇬🇧GB-82.38.31.191-0164
+  - 🇬🇧GB-82.38.31.219-0265
+  - 🇬🇧GB-82.38.31.217-0149
+  - 🇬🇧GB-146.70.61.37-0217
+  - 🇬🇧GB-82.38.31.206-0171
+  - 🇬🇧GB-82.38.31.62-0233
+  - 🇮🇹[www.v2nodes.com] ss-IT-1623
+  - 🇫🇷FR-167.17.64.22-0232
+  - 🇩🇪DE-57.129.113.16-0243
+  - 🇨🇭[www.v2nodes.com] ss-CH-1625
+  - 🇨🇦CA-51.222.141.125-0253
+  - 🇨🇭CH-23.166.88.127-0227
+  - 🇯🇵_日本 (4)
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 3
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 4
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 7
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 24
+  - 🇨🇭CH-79.127.184.104-0225
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 1
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 2
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 8
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 13
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 15
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 22
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 16
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 19
+  - 英国 024
+  - 🇩🇪[www.v2nodes.com] vless-DE-1... 6
+  - 🇫🇮_芬兰 (3)
+  - 🇸🇪SE-138.199.55.243-0208
+  - 🇪🇸ES-108.181.121.170-0242
+  - 🇬🇧GB-141.98.101.182-0269
+  - 🇬🇧GB-141.98.101.179-0271
+  - 🇸🇪[www.v2nodes.com] vless-SE-1... 3
+  - 🇬🇧GB-141.98.101.181-0270
+  - D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_62fabdae
+  - 🇹🇼_TW_台湾_IPV4 (2)
+  - 🇺🇸US-179.255.132.69-5591
+  - 🇺🇸_美国 (10)
+  - 🇭🇰 香港 | HKG 7
+  - U⚪🏳️ukn_dokng.com_31571c1e
+  - 🇰🇷KR-132.145.80.230-1093
+  - 🇩🇪_德国 (20)
+  - 🇺🇸US-140.188.73.129-0264
+  - 🇺🇸_美国 (32)
+  - 🇺🇸_美国 (15)
+  - 以色列 001
+  - 以色列 002
+  - 🇸🇬SG-149.88.107.74-0210
+  - 🇸🇬SG-149.88.106.73-0222
+  - 🇸🇬SG-149.88.106.74-0219
+  - 🇸🇬SG-8.222.172.146-1119
+  - 🇷🇺_俄罗斯 (91)
+  - 🇸🇪_瑞典
+  - A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_1eb50e96
+  - 🇷🇺_俄罗斯 (78)
+  - U⚪🏳️ukn_dokng.com_d2e3450c
+  - 🇷🇺_俄罗斯 (113)
+  - 🇩🇪[www.v2nodes.com] vless-DE-1... 4
+  - U⚪🇩🇪ukn[🤖💬🔮🧩]_dokng.com_fc1aa0c2
+  - 🇯🇵JP-84.247.155.196-0279
+  - 🇳🇱_荷兰 (7)
+  - 🇩🇪[www.v2nodes.com] ss-DE-1602
+  - 🇿🇦ZA-102.37.156.224-0244
+  - D🔴🇮🇹hos[🤖💬🔮🎵]_dokng.com_ed4de7bb
+  - 🇷🇺_俄罗斯 (115)
+  - 🇺🇸 美国 | USA 7
+  - 🇷🇺_俄罗斯 (24)
+  - C🟠🇵🇱hos[🤖💬🔮🧩]_dokng.com_9a51f8f3
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_ed9e5a0d
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_c23341c5
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_8c1c6b5a
+  - 🇳🇱_荷兰
+  - D🔴🇮🇹hos[🤖💬🔮🎵]_dokng.com_01776833
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_9f940a28
+  - 🇳🇱_荷兰 (4)
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_e0e3bc52
+  - 🇮🇳_印度 (2)
+  - 🇷🇺_俄罗斯 (96)
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_444fcb7f
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_8817c7e2
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_79faec8a
+  - 🇺🇸_US_美国_IPV4 (7)
+  - C🟠🇺🇸hos[🤖💬🔮🎵]_dokng.com_1d2afe0c
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 14
+  - 🇺🇸 美国 | USA
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+- name: 🔁 故障转移
+  type: fallback
+  proxies: *id001
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+- name: 🚀 节点选择
+  type: select
+  proxies:
+  - DIRECT
+  - ♻️ 自动选择
+  - 🔁 故障转移
+  - 🏳️ 其他
+  - 🇺🇸 美国
+  - 🇦🇪 阿联酋
+  - 🇳🇱 荷兰
+  - 🇪🇸 西班牙
+  - 🇬🇧 英国
+  - 🇩🇪 德国
+  - 🇮🇹 意大利
+  - 🇫🇷 法国
+  - 🇨🇭 瑞士
+  - 🇨🇦 加拿大
+  - 🇯🇵 日本
+  - 🇫🇮 芬兰
+  - 🇸🇪 瑞典
+  - 🇹🇼 台湾
+  - 🇭🇰 香港
+  - 🇰🇷 韩国
+  - 🇮🇱 以色列
+  - 🇸🇬 新加坡
+  - 🇷🇺 俄罗斯
+  - 🇿🇦 南非
+  - 🇵🇱 波兰
+  - 🇮🇳 印度
+  - shadowsocks-2059002724
+  - vmess-1967807499
+  - vmess-1961344253
+  - vless-2117851927
+  - shadowsocks-2066778717
+  - vmess-2079106676
+  - vmess-2095953727
+  - vmess-1975435105
+  - vmess-1973560061
+  - vmess-2094353414
+  - shadowsocks-1959023489
+  - shadowsocks-1959019486
+  - 🇺🇸US-216.106.178.169-0221
+  - shadowsocks-1959069397
+  - vless-2008695913
+  - shadowsocks-1827964140
+  - vmess-1975435109
+  - vmess-2081189611
+  - vless-2116778765
+  - vless-2150168711
+  - shadowsocks-1959070404
+  - shadowsocks-1958949310
+  - shadowsocks-1959022485
+  - shadowsocks-1827147479
+  - vless-2150223049
+  - shadowsocks-1959049526
+  - vless-2008695006
+  - shadowsocks-1827147377
+  - shadowsocks-1959020488
+  - 🇺🇸US-198.98.53.130-0276
+  - shadowsocks-2049963432
+  - vmess-2074696747
+  - vmess-1971566501
+  - shadowsocks-1959069405
+  - vmess-2070763240
+  - vmess-2078106123
+  - shadowsocks-1870576149
+  - shadowsocks-2049963430
+  - 美国 262
+  - 美国 270
+  - shadowsocks-1959047521
+  - vmess-2086636219
+  - vmess-2070763241
+  - vmess-1961344250
+  - 🇺🇸US-138.197.89.234-0218
+  - 🇺🇸US-15.204.247.244-0250
+  - 🇺🇸US-169.197.141.159-1109
+  - 美国 261
+  - 🇺🇸US-38.91.100.39-0206
+  - 美国 267
+  - 🇺🇸US-15.204.246.132-0251
+  - 🇺🇸US-154.9.249.77-1776
+  - 🇺🇸 美国 | USA 23
+  - C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_6737b60e
+  - 美国 225
+  - 🇺🇸 美国 | USA 12
+  - 🇺🇸US-45.86.51.18-0137
+  - 美国 223
+  - 🇺🇸US-193.151.160.18-0184
+  - 🇦🇪AE-151.241.19.36-0140
+  - 🇳🇱NL-108.181.124.226-0142
+  - 🇦🇪AE-151.241.19.29-0144
+  - 🇳🇱[www.v2nodes.com] ss-NL-1389
+  - 🇪🇸ES-5.188.181.201-5600
+  - 🇬🇧GB-82.38.31.46-0240
+  - 🇪🇸ES-5.188.181.201-0234 | 0.455MB
+  - 美国 328
+  - 🇬🇧GB-82.38.31.189-0163
+  - 🇬🇧GB-94.156.250.148-0252
+  - 🇬🇧GB-178.83.185.156-0235
+  - 🇩🇪_德国 (31)
+  - 🇪🇸ES-5.188.181.201-0256
+  - 🇬🇧GB-82.38.31.184-0154
+  - 🇳🇱NL-109.201.152.181-0159
+  - 🇳🇱NL-193.29.139.198-0143
+  - 🇬🇧GB-82.38.31.214-0146
+  - 🇳🇱[www.v2nodes.com] vless-NL-1
+  - 🇬🇧[www.v2nodes.com] ss-GB-1625
+  - 🇬🇧GB-82.38.31.190-0179
+  - 🇬🇧GB-82.38.31.162-0238
+  - 🇬🇧GB-82.38.31.176-0261
+  - 🇬🇧GB-82.38.31.218-0283
+  - 🇩🇪[www.v2nodes.com] ss-DE-1625
+  - 🇬🇧GB-82.38.31.205-0166
+  - 🇬🇧GB-82.38.31.203-0175
+  - 🇬🇧GB-82.38.31.48-0237
+  - 🇩🇪_德国 (5)
+  - 🇩🇪_德国 (28)
+  - 🇳🇱NL-193.29.139.168-0148
+  - 🇬🇧GB-82.38.31.181-0170
+  - 🇬🇧GB-82.38.31.208-0153
+  - 🇳🇱NL-193.29.139.223-0167
+  - 🇬🇧GB-82.38.31.179-0162
+  - 🇬🇧GB-82.38.31.35-0239
+  - 🇬🇧GB-82.38.31.47-0234
+  - 🇬🇧GB-82.38.31.61-0229
+  - 🇬🇧GB-82.38.31.66-0231
+  - 🇬🇧GB-82.38.31.178-0157
+  - 英国 025
+  - 🇬🇧GB-82.38.31.191-0164
+  - 🇬🇧GB-82.38.31.219-0265
+  - 🇬🇧GB-82.38.31.217-0149
+  - 🇬🇧GB-146.70.61.37-0217
+  - 🇬🇧GB-82.38.31.206-0171
+  - 🇬🇧GB-82.38.31.62-0233
+  - 🇮🇹[www.v2nodes.com] ss-IT-1623
+  - 🇫🇷FR-167.17.64.22-0232
+  - 🇩🇪DE-57.129.113.16-0243
+  - 🇨🇭[www.v2nodes.com] ss-CH-1625
+  - 🇨🇦CA-51.222.141.125-0253
+  - 🇨🇭CH-23.166.88.127-0227
+  - 🇯🇵_日本 (4)
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 3
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 4
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 7
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 24
+  - 🇨🇭CH-79.127.184.104-0225
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 1
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 2
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 8
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 13
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 15
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 22
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 16
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 19
+  - 英国 024
+  - 🇩🇪[www.v2nodes.com] vless-DE-1... 6
+  - 🇫🇮_芬兰 (3)
+  - 🇸🇪SE-138.199.55.243-0208
+  - 🇪🇸ES-108.181.121.170-0242
+  - 🇬🇧GB-141.98.101.182-0269
+  - 🇬🇧GB-141.98.101.179-0271
+  - 🇸🇪[www.v2nodes.com] vless-SE-1... 3
+  - 🇬🇧GB-141.98.101.181-0270
+  - D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_62fabdae
+  - 🇹🇼_TW_台湾_IPV4 (2)
+  - 🇺🇸US-179.255.132.69-5591
+  - 🇺🇸_美国 (10)
+  - 🇭🇰 香港 | HKG 7
+  - U⚪🏳️ukn_dokng.com_31571c1e
+  - 🇰🇷KR-132.145.80.230-1093
+  - 🇩🇪_德国 (20)
+  - 🇺🇸US-140.188.73.129-0264
+  - 🇺🇸_美国 (32)
+  - 🇺🇸_美国 (15)
+  - 以色列 001
+  - 以色列 002
+  - 🇸🇬SG-149.88.107.74-0210
+  - 🇸🇬SG-149.88.106.73-0222
+  - 🇸🇬SG-149.88.106.74-0219
+  - 🇸🇬SG-8.222.172.146-1119
+  - 🇷🇺_俄罗斯 (91)
+  - 🇸🇪_瑞典
+  - A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_1eb50e96
+  - 🇷🇺_俄罗斯 (78)
+  - U⚪🏳️ukn_dokng.com_d2e3450c
+  - 🇷🇺_俄罗斯 (113)
+  - 🇩🇪[www.v2nodes.com] vless-DE-1... 4
+  - U⚪🇩🇪ukn[🤖💬🔮🧩]_dokng.com_fc1aa0c2
+  - 🇯🇵JP-84.247.155.196-0279
+  - 🇳🇱_荷兰 (7)
+  - 🇩🇪[www.v2nodes.com] ss-DE-1602
+  - 🇿🇦ZA-102.37.156.224-0244
+  - D🔴🇮🇹hos[🤖💬🔮🎵]_dokng.com_ed4de7bb
+  - 🇷🇺_俄罗斯 (115)
+  - 🇺🇸 美国 | USA 7
+  - 🇷🇺_俄罗斯 (24)
+  - C🟠🇵🇱hos[🤖💬🔮🧩]_dokng.com_9a51f8f3
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_ed9e5a0d
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_c23341c5
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_8c1c6b5a
+  - 🇳🇱_荷兰
+  - D🔴🇮🇹hos[🤖💬🔮🎵]_dokng.com_01776833
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_9f940a28
+  - 🇳🇱_荷兰 (4)
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_e0e3bc52
+  - 🇮🇳_印度 (2)
+  - 🇷🇺_俄罗斯 (96)
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_444fcb7f
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_8817c7e2
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_79faec8a
+  - 🇺🇸_US_美国_IPV4 (7)
+  - C🟠🇺🇸hos[🤖💬🔮🎵]_dokng.com_1d2afe0c
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 14
+  - 🇺🇸 美国 | USA
+- name: 🏳️ 其他
+  type: url-test
+  proxies:
+  - shadowsocks-2059002724
+  - vmess-1967807499
+  - vmess-1961344253
+  - vless-2117851927
+  - shadowsocks-2066778717
+  - vmess-2079106676
+  - vmess-2095953727
+  - vmess-1975435105
+  - vmess-1973560061
+  - vmess-2094353414
+  - shadowsocks-1959023489
+  - shadowsocks-1959019486
+  - shadowsocks-1959069397
+  - vless-2008695913
+  - shadowsocks-1827964140
+  - vmess-1975435109
+  - vmess-2081189611
+  - vless-2116778765
+  - vless-2150168711
+  - shadowsocks-1959070404
+  - shadowsocks-1958949310
+  - shadowsocks-1959022485
+  - shadowsocks-1827147479
+  - vless-2150223049
+  - shadowsocks-1959049526
+  - vless-2008695006
+  - shadowsocks-1827147377
+  - shadowsocks-1959020488
+  - shadowsocks-2049963432
+  - vmess-2074696747
+  - vmess-1971566501
+  - shadowsocks-1959069405
+  - vmess-2070763240
+  - vmess-2078106123
+  - shadowsocks-1870576149
+  - shadowsocks-2049963430
+  - shadowsocks-1959047521
+  - vmess-2086636219
+  - vmess-2070763241
+  - vmess-1961344250
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇺🇸 美国
+  type: url-test
+  proxies:
+  - 🇺🇸US-216.106.178.169-0221
+  - 🇺🇸US-198.98.53.130-0276
+  - 美国 262
+  - 美国 270
+  - 🇺🇸US-138.197.89.234-0218
+  - 🇺🇸US-15.204.247.244-0250
+  - 🇺🇸US-169.197.141.159-1109
+  - 美国 261
+  - 🇺🇸US-38.91.100.39-0206
+  - 美国 267
+  - 🇺🇸US-15.204.246.132-0251
+  - 🇺🇸US-154.9.249.77-1776
+  - 🇺🇸 美国 | USA 23
+  - C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_6737b60e
+  - 美国 225
+  - 🇺🇸 美国 | USA 12
+  - 🇺🇸US-45.86.51.18-0137
+  - 美国 223
+  - 🇺🇸US-193.151.160.18-0184
+  - 美国 328
+  - 🇺🇸US-179.255.132.69-5591
+  - 🇺🇸_美国 (10)
+  - U⚪🏳️ukn_dokng.com_31571c1e
+  - 🇺🇸US-140.188.73.129-0264
+  - 🇺🇸_美国 (32)
+  - 🇺🇸_美国 (15)
+  - U⚪🏳️ukn_dokng.com_d2e3450c
+  - 🇺🇸 美国 | USA 7
+  - 🇺🇸_US_美国_IPV4 (7)
+  - C🟠🇺🇸hos[🤖💬🔮🎵]_dokng.com_1d2afe0c
+  - 🇺🇸 美国 | USA
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇦🇪 阿联酋
+  type: url-test
+  proxies:
+  - 🇦🇪AE-151.241.19.36-0140
+  - 🇦🇪AE-151.241.19.29-0144
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇳🇱 荷兰
+  type: url-test
+  proxies:
+  - 🇳🇱NL-108.181.124.226-0142
+  - 🇳🇱[www.v2nodes.com] ss-NL-1389
+  - 🇳🇱NL-109.201.152.181-0159
+  - 🇳🇱NL-193.29.139.198-0143
+  - 🇳🇱[www.v2nodes.com] vless-NL-1
+  - 🇳🇱NL-193.29.139.168-0148
+  - 🇳🇱NL-193.29.139.223-0167
+  - 🇳🇱_荷兰 (7)
+  - 🇳🇱_荷兰
+  - 🇳🇱_荷兰 (4)
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇪🇸 西班牙
+  type: url-test
+  proxies:
+  - 🇪🇸ES-5.188.181.201-5600
+  - 🇪🇸ES-5.188.181.201-0234 | 0.455MB
+  - 🇪🇸ES-5.188.181.201-0256
+  - 🇪🇸ES-108.181.121.170-0242
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇬🇧 英国
+  type: url-test
+  proxies:
+  - 🇬🇧GB-82.38.31.46-0240
+  - 🇬🇧GB-82.38.31.189-0163
+  - 🇬🇧GB-94.156.250.148-0252
+  - 🇬🇧GB-178.83.185.156-0235
+  - 🇬🇧GB-82.38.31.184-0154
+  - 🇬🇧GB-82.38.31.214-0146
+  - 🇬🇧[www.v2nodes.com] ss-GB-1625
+  - 🇬🇧GB-82.38.31.190-0179
+  - 🇬🇧GB-82.38.31.162-0238
+  - 🇬🇧GB-82.38.31.176-0261
+  - 🇬🇧GB-82.38.31.218-0283
+  - 🇬🇧GB-82.38.31.205-0166
+  - 🇬🇧GB-82.38.31.203-0175
+  - 🇬🇧GB-82.38.31.48-0237
+  - 🇬🇧GB-82.38.31.181-0170
+  - 🇬🇧GB-82.38.31.208-0153
+  - 🇬🇧GB-82.38.31.179-0162
+  - 🇬🇧GB-82.38.31.35-0239
+  - 🇬🇧GB-82.38.31.47-0234
+  - 🇬🇧GB-82.38.31.61-0229
+  - 🇬🇧GB-82.38.31.66-0231
+  - 🇬🇧GB-82.38.31.178-0157
+  - 英国 025
+  - 🇬🇧GB-82.38.31.191-0164
+  - 🇬🇧GB-82.38.31.219-0265
+  - 🇬🇧GB-82.38.31.217-0149
+  - 🇬🇧GB-146.70.61.37-0217
+  - 🇬🇧GB-82.38.31.206-0171
+  - 🇬🇧GB-82.38.31.62-0233
+  - 英国 024
+  - 🇬🇧GB-141.98.101.182-0269
+  - 🇬🇧GB-141.98.101.179-0271
+  - 🇬🇧GB-141.98.101.181-0270
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇩🇪 德国
+  type: url-test
+  proxies:
+  - 🇩🇪_德国 (31)
+  - 🇩🇪[www.v2nodes.com] ss-DE-1625
+  - 🇩🇪_德国 (5)
+  - 🇩🇪_德国 (28)
+  - 🇩🇪DE-57.129.113.16-0243
+  - 🇩🇪[www.v2nodes.com] vless-DE-1... 6
+  - D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_62fabdae
+  - 🇩🇪_德国 (20)
+  - 🇩🇪[www.v2nodes.com] vless-DE-1... 4
+  - U⚪🇩🇪ukn[🤖💬🔮🧩]_dokng.com_fc1aa0c2
+  - 🇩🇪[www.v2nodes.com] ss-DE-1602
+  - D🔴🇮🇹hos[🤖💬🔮🎵]_dokng.com_ed4de7bb
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇮🇹 意大利
+  type: url-test
+  proxies:
+  - 🇮🇹[www.v2nodes.com] ss-IT-1623
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_ed9e5a0d
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_c23341c5
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_8c1c6b5a
+  - D🔴🇮🇹hos[🤖💬🔮🎵]_dokng.com_01776833
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_9f940a28
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_e0e3bc52
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_444fcb7f
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_8817c7e2
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_79faec8a
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇫🇷 法国
+  type: url-test
+  proxies:
+  - 🇫🇷FR-167.17.64.22-0232
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇨🇭 瑞士
+  type: url-test
+  proxies:
+  - 🇨🇭[www.v2nodes.com] ss-CH-1625
+  - 🇨🇭CH-23.166.88.127-0227
+  - 🇨🇭CH-79.127.184.104-0225
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇨🇦 加拿大
+  type: url-test
+  proxies:
+  - 🇨🇦CA-51.222.141.125-0253
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇯🇵 日本
+  type: url-test
+  proxies:
+  - 🇯🇵_日本 (4)
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 3
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 4
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 7
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 24
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 1
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 2
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 8
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 13
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 15
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 22
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 16
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 19
+  - 🇯🇵JP-84.247.155.196-0279
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625... 14
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇫🇮 芬兰
+  type: url-test
+  proxies:
+  - 🇫🇮_芬兰 (3)
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇸🇪 瑞典
+  type: url-test
+  proxies:
+  - 🇸🇪SE-138.199.55.243-0208
+  - 🇸🇪[www.v2nodes.com] vless-SE-1... 3
+  - 🇸🇪_瑞典
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇹🇼 台湾
+  type: url-test
+  proxies:
+  - 🇹🇼_TW_台湾_IPV4 (2)
+  - A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_1eb50e96
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇭🇰 香港
+  type: url-test
+  proxies:
+  - 🇭🇰 香港 | HKG 7
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇰🇷 韩国
+  type: url-test
+  proxies:
+  - 🇰🇷KR-132.145.80.230-1093
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇮🇱 以色列
+  type: url-test
+  proxies:
+  - 以色列 001
+  - 以色列 002
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇸🇬 新加坡
+  type: url-test
+  proxies:
+  - 🇸🇬SG-149.88.107.74-0210
+  - 🇸🇬SG-149.88.106.73-0222
+  - 🇸🇬SG-149.88.106.74-0219
+  - 🇸🇬SG-8.222.172.146-1119
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇷🇺 俄罗斯
+  type: url-test
+  proxies:
+  - 🇷🇺_俄罗斯 (91)
+  - 🇷🇺_俄罗斯 (78)
+  - 🇷🇺_俄罗斯 (113)
+  - 🇷🇺_俄罗斯 (115)
+  - 🇷🇺_俄罗斯 (24)
+  - 🇷🇺_俄罗斯 (96)
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇿🇦 南非
+  type: url-test
+  proxies:
+  - 🇿🇦ZA-102.37.156.224-0244
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇵🇱 波兰
+  type: url-test
+  proxies:
+  - C🟠🇵🇱hos[🤖💬🔮🧩]_dokng.com_9a51f8f3
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇮🇳 印度
+  type: url-test
+  proxies:
+  - 🇮🇳_印度 (2)
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🌍 国外媒体
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - ♻️ 自动选择
+  - 🔁 故障转移
+- name: 🤖 AI服务
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - ♻️ 自动选择
+  - 🔁 故障转移
+- name: 📲 电报消息
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - ♻️ 自动选择
+  - 🔁 故障转移
+- name: 🎯 全球直连
+  type: select
+  proxies:
+  - DIRECT
+  - 🚀 节点选择
+- name: 🛑 广告拦截
+  type: select
+  proxies:
+  - REJECT
+  - DIRECT
+- name: 🐟 漏网之鱼
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - DIRECT
+rules:
+- GEOSITE,category-ads-all,🛑 广告拦截
+- GEOIP,private,DIRECT,no-resolve
+- GEOSITE,private,DIRECT
+- GEOSITE,cn,DIRECT
+- GEOIP,cn,DIRECT
+- GEOSITE,openai,🤖 AI服务
+- GEOSITE,anthropic,🤖 AI服务
+- GEOSITE,google-gemini,🤖 AI服务
+- GEOSITE,category-ai-chat-!cn,🤖 AI服务
+- GEOSITE,youtube,🌍 国外媒体
+- GEOSITE,netflix,🌍 国外媒体
+- GEOSITE,disney,🌍 国外媒体
+- GEOSITE,hbo,🌍 国外媒体
+- GEOSITE,spotify,🌍 国外媒体
+- GEOSITE,bilibili,🎯 全球直连
+- GEOSITE,telegram,📲 电报消息
+- GEOSITE,twitter,🚀 节点选择
+- GEOSITE,google,🚀 节点选择
+- GEOSITE,github,🚀 节点选择
+- GEOSITE,geolocation-!cn,🚀 节点选择
+- GEOIP,telegram,📲 电报消息,no-resolve
+- MATCH,🐟 漏网之鱼
